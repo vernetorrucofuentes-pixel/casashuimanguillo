@@ -1,0 +1,210 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Casas en venta · Huimanguillo, Tabasco</title>
+<meta name="claude:search" content="Página inmobiliaria con cuatro casas familiares en venta en Huimanguillo, Tabasco. Cada casa tiene galería exterior, interior, planos y una vista guiada panorámica arrastrable, con botón de contacto por WhatsApp. Estilo claro y cálido con animaciones, barra de navegación inferior en móvil, formas de pago (FOVISSSTE, crédito bancario, recursos propios) y una sección para promocionar otras casas o negocios.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#fbf8f3;--card:#ffffff;--tx:#2a2118;--mu:#6f6558;--ac:#a3601c;--ln:#e8dfd1;box-sizing:border-box;color-scheme:light;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+*,*::before,*::after{box-sizing:inherit}
+html{scroll-behavior:smooth;scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;background:var(--bg);color:var(--tx);font:400 16px/1.6 Inter,system-ui,sans-serif;overflow-x:hidden}
+h1,h2,h3{font-family:'Cormorant Garamond',Georgia,serif;font-weight:600;margin:0;line-height:1.1}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1150px;margin:auto;padding:0 22px}
+nav{position:fixed;top:0;left:0;right:0;z-index:20;display:flex;justify-content:space-between;align-items:center;padding:14px 22px;padding-top:calc(14px + env(safe-area-inset-top,0px));transition:.4s}
+nav.s{background:rgba(251,248,243,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--ln)}
+.logo{font-family:'Cormorant Garamond',Georgia,serif;font-size:22px;color:var(--ac)}
+.btn{display:inline-flex;gap:8px;align-items:center;padding:12px 22px;border-radius:99px;border:1px solid var(--ac);color:var(--ac);font-weight:500;cursor:pointer;background:none;font-size:15px;transition:.3s}
+.btn:hover{background:var(--ac);color:#111;transform:translateY(-2px)}
+.btn.fill{background:#25d366;border-color:#25d366;color:#06240f}
+.btn.fill:hover{background:#3be67b;color:#06240f}
+.hero{min-height:100vh;display:grid;place-items:center;text-align:center;position:relative;overflow:hidden;padding:110px 22px 60px}
+.hero::before{content:"";position:absolute;inset:-20%;background:radial-gradient(circle at 30% 30%,#f7dcae 0,transparent 45%),radial-gradient(circle at 75% 70%,#f1e3c9 0,transparent 50%);animation:drift 18s ease-in-out infinite alternate}
+@keyframes drift{to{transform:translate(4%,-3%) scale(1.1)}}
+.hero>div{position:relative}
+.hero small{letter-spacing:.35em;text-transform:uppercase;color:var(--ac);font-size:12px}
+.hero h1{font-size:clamp(46px,9vw,110px);margin:18px 0}
+.hero h1 em{color:var(--ac);font-style:italic}
+.hero p{max-width:540px;margin:0 auto 32px;color:var(--mu)}
+.stats{display:flex;justify-content:center;gap:40px;margin-top:50px;flex-wrap:wrap}
+.stats b{display:block;font:600 40px 'Cormorant Garamond',Georgia,serif;color:var(--ac)}
+.stats span{font-size:13px;color:var(--mu)}
+section{padding:90px 0}
+.tt{text-align:center;margin-bottom:46px}
+.tt small{color:var(--ac);letter-spacing:.3em;text-transform:uppercase;font-size:12px}
+.tt h2{font-size:clamp(34px,5vw,54px);margin-top:10px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:22px}
+.card{background:var(--card);border:1px solid var(--ln);border-radius:18px;overflow:hidden;cursor:pointer;transition:.45s}
+.card:hover{transform:translateY(-8px);border-color:var(--ac);box-shadow:0 22px 50px rgba(0,0,0,.5)}
+.card .im{aspect-ratio:4/3;overflow:hidden}
+.card img{width:100%;height:100%;object-fit:cover;display:block;transition:.7s}
+.card:hover img{transform:scale(1.08)}
+.card .in{padding:18px 20px 22px}
+.card h3{font-size:28px}
+.card .pr{color:var(--ac);font-size:20px;margin:4px 0 10px}
+.chips{display:flex;gap:14px;color:var(--mu);font-size:13px;flex-wrap:wrap}
+.rv{opacity:0;transform:translateY(40px);transition:opacity .9s,transform .9s}
+.rv.on{opacity:1;transform:none}
+.loc{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center}
+@media(max-width:760px){.loc{grid-template-columns:1fr}}
+.map{aspect-ratio:4/3;border-radius:18px;border:1px solid var(--ln);position:relative;overflow:hidden;background:repeating-linear-gradient(0deg,#16140f 0 38px,#1d1a13 38px 40px),#16140f;display:grid;place-items:center}
+.pin{width:26px;height:26px;border-radius:50% 50% 50% 0;background:var(--ac);transform:rotate(-45deg);position:relative;animation:bob 1.8s ease-in-out infinite}
+.pin::after{content:"";position:absolute;inset:8px;background:#111;border-radius:50%}
+@keyframes bob{50%{translate:0 -10px}}
+.ov{position:fixed;inset:0;z-index:50;background:rgba(0,0,0,.82);backdrop-filter:blur(6px);display:none;overflow-y:auto;padding:calc(20px + env(safe-area-inset-top,0px)) 14px 20px}
+.ov.on{display:block}
+.md{max-width:980px;margin:auto;background:var(--bg);border:1px solid var(--ln);border-radius:20px;padding:24px;animation:up .5s}
+@keyframes up{from{opacity:0;transform:translateY(40px)}}
+.hd{display:flex;justify-content:space-between;gap:12px;align-items:flex-start;margin-bottom:16px}
+.hd h2{font-size:40px}
+.x{background:none;border:1px solid var(--ln);color:var(--tx);width:40px;height:40px;border-radius:50%;font-size:20px;cursor:pointer}
+.tabs{display:flex;gap:6px;overflow-x:auto;border-bottom:1px solid var(--ln);margin-bottom:18px}
+.tabs button{background:none;border:0;color:var(--mu);padding:10px 16px;cursor:pointer;font:500 15px Inter,sans-serif;border-bottom:2px solid transparent;white-space:nowrap}
+.tabs button.on{color:var(--ac);border-color:var(--ac)}
+.big{width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:14px;display:block;animation:fade .6s}
+@keyframes fade{from{opacity:0}}
+.th{display:flex;gap:10px;margin-top:10px;overflow-x:auto}
+.th img{width:110px;height:74px;object-fit:cover;border-radius:10px;cursor:pointer;opacity:.55;transition:.3s;border:2px solid transparent}
+.th img.on,.th img:hover{opacity:1;border-color:var(--ac)}
+.pano{height:min(60vh,420px);border-radius:14px;background-repeat:repeat-x;background-size:auto 100%;cursor:grab;touch-action:pan-y;position:relative;overflow:hidden}
+.pano:active{cursor:grabbing}
+.pano .hint{position:absolute;bottom:12px;left:50%;transform:translateX(-50%);background:rgba(0,0,0,.6);padding:6px 14px;border-radius:99px;font-size:12px;color:var(--ac)}
+iframe{width:100%;height:min(60vh,420px);border:0;border-radius:14px}
+.rooms{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}
+.rooms button{padding:8px 16px;border-radius:99px;border:1px solid var(--ln);background:var(--card);color:var(--tx);cursor:pointer}
+.rooms button.on{border-color:var(--ac);color:var(--ac)}
+.ft{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px;margin:16px 0}
+.ft div{background:var(--card);border:1px solid var(--ln);border-radius:12px;padding:12px 14px;font-size:14px;color:var(--mu)}
+.ft b{display:block;color:var(--tx);font-size:18px}
+.act{display:flex;gap:10px;flex-wrap:wrap;margin-top:20px}
+footer{border-top:1px solid var(--ln);padding:34px 0;text-align:center;color:var(--mu);font-size:14px}
+.wa{position:fixed;right:18px;bottom:calc(18px + env(safe-area-inset-bottom,0px));z-index:30;width:58px;height:58px;border-radius:50%;background:#25d366;display:grid;place-items:center;box-shadow:0 8px 24px rgba(0,0,0,.5);animation:pulse 2.4s infinite;font-size:28px}
+@keyframes pulse{0%{box-shadow:0 0 0 0 rgba(37,211,102,.6)}100%{box-shadow:0 0 0 22px rgba(37,211,102,0)}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+.btn:hover{color:#fff}
+.btn.fill{color:#fff;background:#1fa855;border-color:#1fa855}.btn.fill:hover{background:#17924a;color:#fff}
+.card{box-shadow:0 2px 10px rgba(80,60,30,.06)}.card:hover{box-shadow:0 22px 44px rgba(120,80,30,.18)}
+.map{background:repeating-linear-gradient(0deg,#f1e8d9 0 38px,#ebe0cd 38px 40px),#f1e8d9}.pin::after{background:#fff}
+.wa{box-shadow:0 8px 24px rgba(0,0,0,.25)}
+.pay{margin-top:12px;display:flex;flex-wrap:wrap;gap:6px}.pay i{font-style:normal;font-size:12px;background:#eef6ec;color:#2d6a3a;border:1px solid #cfe5cc;padding:3px 10px;border-radius:99px}
+.payb{margin-top:16px;padding:14px 16px;background:var(--card);border:1px solid var(--ln);border-radius:14px}.payb small{display:block;color:var(--mu);margin-top:8px}
+.more{margin-top:12px;color:var(--ac);font-size:14px;font-weight:500}
+.promo{display:flex;gap:24px;align-items:center;justify-content:space-between;flex-wrap:wrap;background:linear-gradient(135deg,#fff3dd,#fbe3bb);border:1px solid #efd3a0;border-radius:22px;padding:34px}.promo h2{font-size:clamp(28px,4vw,40px);margin-top:6px}.promo p{color:var(--mu);margin:8px 0 0;max-width:520px}
+.tl{display:flex;gap:22px;align-items:center}.tl a:not(.btn){font-size:14px;color:var(--mu)}.tl a:not(.btn):hover{color:var(--ac)}.tl .btn{padding:8px 18px}
+.bn{position:fixed;left:0;right:0;bottom:0;z-index:40;display:none;background:rgba(255,255,255,.95);backdrop-filter:blur(12px);border-top:1px solid var(--ln);padding:6px 6px calc(6px + env(safe-area-inset-bottom,0px))}
+.bn a{flex:1;display:flex;flex-direction:column;align-items:center;gap:2px;font-size:11px;color:var(--mu);padding:4px 0}.bn a span{font-size:20px}.bn a.on{color:var(--ac);font-weight:500}.bn a.g{color:#17924a}
+footer b{color:var(--ac)}
+@media(max-width:760px){.tl{display:none}.bn{display:flex}.wa{display:none}body{padding-bottom:76px}}
+</style></head>
+<body>
+<nav id="nav"><span class="logo">Casas Familia</span><div class="tl"><a href="#casas">Casas</a><a href="#ubicacion">Ubicación</a><a href="#anunciate">Promociona</a><a class="btn fill" id="navwa" target="_blank" rel="noopener" href="#">WhatsApp</a></div></nav>
+<div class="bn"><a href="#inicio" data-s="inicio"><span>🏠</span>Inicio</a><a href="#casas" data-s="casas"><span>🏡</span>Casas</a><a href="#ubicacion" data-s="ubicacion"><span>📍</span>Ubicación</a><a href="#anunciate" data-s="anunciate"><span>📣</span>Promociona</a><a class="g" id="bwa" target="_blank" rel="noopener" href="#"><span>💬</span>WhatsApp</a></div>
+
+<header class="hero" id="inicio"><div>
+<small>Huimanguillo · Tabasco</small>
+<h1>Un hogar con <em>historia</em>,<br>listo para ti</h1>
+<p>Cuatro casas cuidadas por nuestra familia. Recórrelas por dentro, conoce su diseño y escríbenos directo.</p>
+<a class="btn" href="#casas">Ver las casas ↓</a><div class="pay" style="justify-content:center;margin-top:22px"><i>✓ Crédito FOVISSSTE</i><i>✓ Crédito bancario</i><i>✓ Recursos propios</i></div><small style="display:block;margin-top:8px;color:var(--mu);letter-spacing:0;text-transform:none">Infonavit: por el momento no.</small>
+<div class="stats"><div><b data-n="4">0</b><span>Casas disponibles</span></div><div><b data-n="360">0</b><span>Vista guiada</span></div><div><b data-n="1">0</b><span>Trato directo</span></div></div>
+</div></header>
+
+<section id="casas"><div class="wrap">
+<div class="tt rv"><small>Propiedades</small><h2>Elige tu próxima casa</h2><p style="color:var(--mu);margin:10px 0 0">Toca una casa para ver fotos, interior, planos y recorrido 360°.</p></div>
+<div class="grid" id="grid"></div>
+</div></section>
+
+<section id="ubicacion" style="background:#f3ece0"><div class="wrap loc">
+<div class="rv"><div class="tt" style="text-align:left;margin-bottom:20px"><small>Ubicación</small><h2>Dónde estamos</h2></div>
+<p style="color:var(--mu)">Huimanguillo, Tabasco. Cada casa tiene su ubicación exacta en Google Maps; entra a la casa que te interese y toca “Ver ubicación”.</p>
+<a class="btn" id="mapall" target="_blank" rel="noopener" href="#">Abrir en Google Maps</a></div>
+<div class="map rv"><div class="pin"></div></div>
+</div></section>
+
+<section id="anunciate"><div class="wrap"><div class="promo rv"><div><small style="color:var(--ac);letter-spacing:.3em;text-transform:uppercase;font-size:12px">Promociona</small><h2>¿Quieres promocionar tu casa o tu negocio?</h2><p>Escríbeme y te ayudo a darlo a conocer con una página como esta.</p></div><a class="btn fill" id="pwa" target="_blank" rel="noopener" href="#">Escríbeme por WhatsApp</a></div></div></section>
+
+<section id="contacto"><div class="wrap tt rv"><small>Contacto</small><h2>Agenda tu visita</h2>
+<p style="color:var(--mu);max-width:480px;margin:14px auto 26px">Escríbenos por WhatsApp y coordinamos una visita o una videollamada.</p>
+<a class="btn fill" id="cwa" href="#">Escribir por WhatsApp</a></div></section>
+
+<footer>Venta directa de propietarios · Desarrollado por <b>Ing. Verne Torruco Fuentes</b><br>© <span id="yr"></span></footer>
+<a class="wa" id="fwa" href="#" aria-label="WhatsApp">💬</a>
+
+<div class="ov" id="ov"><div class="md" id="md"></div></div>
+
+<script>
+// ====== CONFIGURA AQUÍ ======
+const TEL="5219370000000"; // WhatsApp de las casas: 52 + 1 + número a 10 dígitos
+const TELDEV="5219370000000"; // WhatsApp para quien quiera promocionarse contigo
+const CIUDAD="Huimanguillo, Tabasco";
+const H=[
+ {n:"Casa 1",hue:32,precio:"$0,000,000 MXN",rec:3,ban:2,m2:180,est:2,desc:"Casa amplia con patio y cocina integral.",mapa:"Huimanguillo, Tabasco",tour:"",
+  ext:[],int:[],plano:"",pano:{"Sala":"","Cocina":"","Recámara":"","Patio":""}},
+ {n:"Casa 2",hue:18,precio:"$0,000,000 MXN",rec:2,ban:1,m2:120,est:1,desc:"Ideal para familia pequeña, ubicación tranquila.",mapa:"Huimanguillo, Tabasco",tour:"",
+  ext:[],int:[],plano:"",pano:{"Sala":"","Cocina":"","Recámara":""}},
+ {n:"Casa 3",hue:45,precio:"$0,000,000 MXN",rec:4,ban:3,m2:250,est:3,desc:"Espacios generosos, cochera techada y jardín.",mapa:"Huimanguillo, Tabasco",tour:"",
+  ext:[],int:[],plano:"",pano:{"Sala":"","Comedor":"","Recámara":"","Jardín":""}},
+ {n:"Casa 4",hue:8,precio:"$0,000,000 MXN",rec:3,ban:2,m2:160,est:2,desc:"Casa de un nivel, lista para habitar.",mapa:"Huimanguillo, Tabasco",tour:"",
+  ext:[],int:[],plano:"",pano:{"Sala":"","Cocina":"","Patio":""}}
+];
+// Fotos: pon rutas como "img/casa1-fachada.jpg". Si está vacío se muestra un marcador.
+// ============================
+const $=s=>document.querySelector(s);
+const wa=(t,tel=TEL)=>`https://wa.me/${tel}?text=${encodeURIComponent(t)}`;
+const PAY=["Crédito FOVISSSTE","Crédito bancario","Recursos propios"];
+const payHTML=`<div class="pay">${PAY.map(p=>`<i>✓ ${p}</i>`).join("")}</div>`;
+const ph=(t,h,w=1200,hh=750)=>"data:image/svg+xml,"+encodeURIComponent(`<svg xmlns="http://www.w3.org/2000/svg" width="${w}" height="${hh}"><defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="hsl(${h},55%,88%)"/><stop offset="1" stop-color="hsl(${h+25},50%,76%)"/></linearGradient></defs><rect width="100%" height="100%" fill="url(#g)"/><path d="M${w/2-60} ${hh/2+10}l60-50 60 50v50h-120z" fill="none" stroke="#a3601c" stroke-width="3" opacity=".8"/><text x="50%" y="${hh/2+110}" fill="#7a4511" font-family="Georgia,serif" font-size="30" text-anchor="middle">${t} · foto pendiente</text></svg>`);
+const pick=(arr,i,t,h)=>arr&&arr[i]?arr[i]:ph(t,h);
+["navwa","cwa","fwa","bwa"].forEach(i=>$("#"+i).href=wa("Hola, me interesa una de las casas en venta."));
+$("#pwa").href=wa("Hola Ing. Verne, quiero promocionar mi casa o negocio.",TELDEV);
+$("#mapall").href="https://www.google.com/maps/search/"+encodeURIComponent(CIUDAD);
+$("#yr").textContent=new Date().getFullYear();
+
+$("#grid").innerHTML=H.map((c,i)=>`<article class="card rv" data-i="${i}"><div class="im"><img src="${pick(c.ext,0,c.n,c.hue)}" alt="${c.n}" loading="lazy"></div><div class="in"><h3>${c.n}</h3><div class="pr">${c.precio}</div><div class="chips"><span>🛏 ${c.rec}</span><span>🛁 ${c.ban}</span><span>📐 ${c.m2} m²</span><span>🚗 ${c.est}</span></div>${payHTML}<div class="more">Ver fotos y recorrido →</div></div></article>`).join("");
+document.querySelectorAll(".card").forEach(e=>e.onclick=()=>openH(+e.dataset.i));
+
+let cur,tab="ext",panoT;
+function openH(i){cur=H[i];tab="ext";$("#ov").classList.add("on");document.body.style.overflow="hidden";draw()}
+function closeH(){$("#ov").classList.remove("on");document.body.style.overflow="";cancelAnimationFrame(panoT)}
+$("#ov").onclick=e=>{if(e.target.id==="ov")closeH()};
+addEventListener("keydown",e=>e.key==="Escape"&&closeH());
+
+function gallery(arr,label,c){
+ const n=Math.max(arr.length,4);const src=k=>pick(arr,k,`${c.n} · ${label} ${k+1}`,c.hue+k*6);
+ return `<img class="big" id="big" src="${src(0)}" alt="${label}"><div class="th">${Array.from({length:n},(_,k)=>`<img src="${src(k)}" data-k="${k}" class="${k?"":"on"}" alt="">`).join("")}</div>`}
+
+function body(){const c=cur;
+ if(tab==="ext")return gallery(c.ext,"Exterior",c);
+ if(tab==="int")return gallery(c.int,"Interior",c);
+ if(tab==="dis")return `<img class="big" src="${c.plano||ph(c.n+" · plano",c.hue)}" alt="Plano"><div class="ft"><div><b>${c.rec}</b>Recámaras</div><div><b>${c.ban}</b>Baños</div><div><b>${c.m2} m²</b>Construcción</div><div><b>${c.est}</b>Autos</div></div><p style="color:var(--mu)">${c.desc}</p>`;
+ if(c.tour)return `<iframe src="${c.tour}" allowfullscreen loading="lazy" title="Tour 3D"></iframe>`;
+ const r=Object.keys(c.pano);
+ return `<div class="pano" id="pano"><span class="hint">↔ Arrastra para girar</span></div><div class="rooms">${r.map((k,j)=>`<button data-r="${k}" class="${j?"":"on"}">${k}</button>`).join("")}</div>`}
+
+function draw(){const c=cur;cancelAnimationFrame(panoT);
+ $("#md").innerHTML=`<div class="hd"><div><h2>${c.n}</h2><div style="color:var(--ac);font-size:20px">${c.precio}</div></div><button class="x" onclick="closeH()" aria-label="Cerrar">×</button></div>
+ <div class="tabs">${[["ext","Exterior"],["int","Interior"],["dis","Diseño y planos"],["tour","Vista guiada 360°"]].map(([k,l])=>`<button data-t="${k}" class="${k===tab?"on":""}">${l}</button>`).join("")}</div>
+ <div id="bd">${body()}</div>
+ <div class="payb"><b>Formas de pago</b>${payHTML}<small>Infonavit: por el momento no.</small></div>
+ <div class="act"><a class="btn fill" target="_blank" rel="noopener" href="${wa(`Hola, me interesa la ${c.n}. ¿Podemos agendar una visita?`)}">Preguntar por WhatsApp</a><a class="btn" target="_blank" rel="noopener" href="https://www.google.com/maps/search/${encodeURIComponent(c.mapa)}">📍 Ver ubicación</a></div>`;
+ document.querySelectorAll(".tabs button").forEach(b=>b.onclick=()=>{tab=b.dataset.t;draw()});
+ document.querySelectorAll(".th img").forEach(t=>t.onclick=()=>{$("#big").src=t.src;document.querySelectorAll(".th img").forEach(x=>x.classList.remove("on"));t.classList.add("on")});
+ if(tab==="tour"&&!c.tour)initPano()}
+
+function initPano(){const c=cur,p=$("#pano");let room=Object.keys(c.pano)[0],x=0,drag=false,sx=0,sv=0,auto=true;
+ const set=()=>{p.style.backgroundImage=`url("${c.pano[room]||ph(c.n+" · "+room+" (panorámica)",c.hue+Object.keys(c.pano).indexOf(room)*10,2400,600)}")`};set();
+ p.onpointerdown=e=>{drag=true;auto=false;sx=e.clientX;sv=x;p.setPointerCapture(e.pointerId);p.querySelector(".hint")?.remove()};
+ p.onpointermove=e=>{if(drag){x=sv+(e.clientX-sx);p.style.backgroundPositionX=x+"px"}};
+ p.onpointerup=()=>drag=false;
+ document.querySelectorAll(".rooms button").forEach(b=>b.onclick=()=>{room=b.dataset.r;x=0;auto=true;document.querySelectorAll(".rooms button").forEach(y=>y.classList.remove("on"));b.classList.add("on");set()});
+ (function loop(){if(auto){x-=.4;p.style.backgroundPositionX=x+"px"}panoT=requestAnimationFrame(loop)})()}
+
+// scroll: nav + reveal + contadores
+const secs=["inicio","casas","ubicacion","anunciate"].map(i=>document.getElementById(i));
+addEventListener("scroll",()=>{$("#nav").classList.toggle("s",scrollY>40);let a="inicio";secs.forEach(s=>{if(s.getBoundingClientRect().top<innerHeight*.4)a=s.id});document.querySelectorAll("[data-s]").forEach(l=>l.classList.toggle("on",l.dataset.s===a))},{passive:true});
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add("on");io.unobserve(e.target)}}),{threshold:.15});
+document.querySelectorAll(".rv").forEach((e,i)=>{e.style.transitionDelay=(i%4)*90+"ms";io.observe(e)});
+document.querySelectorAll("[data-n]").forEach(e=>{const n=+e.dataset.n;let v=0;const t=setInterval(()=>{v+=Math.ceil(n/40);if(v>=n){v=n;clearInterval(t)}e.textContent=v},35)});
+</script>
+</body></html>
