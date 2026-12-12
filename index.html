@@ -62,7 +62,6 @@ svg.i.fill{fill:currentColor;stroke:none}
 .progress{position:fixed;top:0;left:0;right:0;height:2px;background:var(--accent);transform:scaleX(0);transform-origin:left;z-index:100;transition:transform .1s linear;pointer-events:none}
 .wrap{max-width:1200px;margin:auto;padding:0 28px;position:relative}
 
-/* NAV */
 #nav{position:fixed;top:0;left:0;right:0;z-index:20;display:flex;align-items:center;justify-content:space-between;padding:20px 28px;padding-top:calc(20px + env(safe-area-inset-top,0px));transition:padding .35s var(--ease),background .35s var(--ease),border-color .35s var(--ease);border-bottom:1px solid transparent;gap:12px}
 #nav.scrolled{background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(16px) saturate(150%);-webkit-backdrop-filter:blur(16px) saturate(150%);border-bottom-color:var(--line);padding-top:calc(12px + env(safe-area-inset-top,0px));padding-bottom:12px}
 .brand{display:flex;align-items:center;gap:10px;font-family:var(--font-display);font-size:19px;color:var(--ink);letter-spacing:-.02em;font-weight:500;line-height:1.1;min-width:0}
@@ -80,7 +79,6 @@ svg.i.fill{fill:currentColor;stroke:none}
 [data-theme="light"] .icon-sun{display:none}
 [data-theme="dark"] .icon-moon{display:none}
 
-/* BUTTONS */
 .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:12px 22px;border-radius:99px;border:1px solid transparent;font:500 14.5px/1 var(--font-body);cursor:pointer;transition:.28s var(--ease);white-space:nowrap}
 .btn svg.i{font-size:16px}
 .btn-sm{padding:9px 16px;font-size:13.5px}
@@ -95,7 +93,6 @@ svg.i.fill{fill:currentColor;stroke:none}
 .btn-outline{background:transparent;border-color:var(--accent);color:var(--accent)}
 .btn-outline:hover{background:var(--accent);color:#fff}
 
-/* HERO */
 .hero{position:relative;padding:140px 0 70px;overflow:hidden}
 .hero::before{content:"";position:absolute;inset:0;background:radial-gradient(ellipse 60% 50% at 20% 10%,color-mix(in srgb,var(--accent) 18%,transparent),transparent 60%),radial-gradient(ellipse 50% 40% at 90% 90%,color-mix(in srgb,var(--accent) 12%,transparent),transparent 55%);pointer-events:none;opacity:.7}
 .hero-grid{display:grid;grid-template-columns:1.1fr 1fr;gap:64px;align-items:center;position:relative}
@@ -120,7 +117,6 @@ svg.i.fill{fill:currentColor;stroke:none}
 @keyframes floatB{50%{transform:translateY(8px)}}
 @keyframes floatC{50%{transform:translateY(-6px)}}
 
-/* TRUST */
 .trust{padding:20px 0;border-block:1px solid var(--line);background:var(--paper)}
 .trust-inner{display:flex;gap:32px;align-items:center;flex-wrap:wrap;justify-content:center;font-size:13.5px;color:var(--muted)}
 .trust-inner>span:first-child{font-weight:600;color:var(--ink);letter-spacing:.02em}
@@ -129,7 +125,6 @@ svg.i.fill{fill:currentColor;stroke:none}
 .trust-inner i.no{color:var(--muted);opacity:.7}
 .trust-inner i.no svg{color:var(--red)}
 
-/* SECTION HEAD */
 .section-head{display:flex;justify-content:space-between;align-items:flex-end;gap:32px;margin-bottom:48px;flex-wrap:wrap}
 .section-head h2{font-size:clamp(32px,4.4vw,52px);letter-spacing:-.025em;margin-top:8px}
 .section-head.center{display:block;text-align:center;margin-bottom:56px}
@@ -137,7 +132,6 @@ svg.i.fill{fill:currentColor;stroke:none}
 .section-sub{color:var(--muted);font-size:15.5px;max-width:440px;line-height:1.6;margin:0}
 section.collection{padding:110px 0 90px}
 
-/* CARDS */
 .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(310px,1fr));gap:24px}
 .card{background:var(--paper);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;cursor:pointer;transition:.45s var(--ease);position:relative;display:flex;flex-direction:column}
 .card:hover{transform:translateY(-6px);border-color:var(--accent);box-shadow:var(--shadow-lg)}
@@ -161,7 +155,6 @@ section.collection{padding:110px 0 90px}
 .card-foot .cta{display:inline-flex;align-items:center;gap:6px;transition:gap .25s var(--ease)}
 .card:hover .card-foot .cta{gap:10px}
 
-/* TRÁMITES */
 .tramites{padding:100px 0;background:var(--paper);border-block:1px solid var(--line)}
 .tram-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:20px}
 .tram-card{padding:32px 26px;border-radius:18px;background:var(--bg);border:1px solid var(--line);transition:.35s var(--ease);position:relative;overflow:hidden}
@@ -172,7 +165,6 @@ section.collection{padding:110px 0 90px}
 .tram-card h3{font-size:19px;margin-bottom:8px;font-weight:500;letter-spacing:-.01em}
 .tram-card p{margin:0;color:var(--muted);font-size:14px;line-height:1.6}
 
-/* LOCATION */
 .location{padding:100px 0}
 .loc-grid{display:grid;grid-template-columns:1fr 1.1fr;gap:56px;align-items:center}
 .loc-text h2{font-size:clamp(30px,3.8vw,44px);margin:10px 0 16px}
@@ -190,7 +182,6 @@ section.collection{padding:110px 0 90px}
 .map-attr a{color:var(--accent)}
 [data-theme="dark"] .map-attr{background:rgba(0,0,0,.7)}
 
-/* FAQ */
 .faq{padding:100px 0;background:var(--paper);border-block:1px solid var(--line)}
 .faq-list{max-width:760px;margin:0 auto;display:flex;flex-direction:column;gap:10px}
 .faq details{background:var(--bg);border:1px solid var(--line);border-radius:14px;transition:.3s var(--ease)}
@@ -201,7 +192,6 @@ section.collection{padding:110px 0 90px}
 .faq details[open] summary::after{transform:rotate(45deg)}
 .faq details p{margin:0;padding:0 24px 22px;color:var(--muted);font-size:14.5px;line-height:1.65}
 
-/* PROMO */
 .promo{padding:70px 0}
 .promo-card{background:linear-gradient(135deg,var(--accent-soft) 0%,color-mix(in srgb,var(--accent) 25%,var(--accent-soft)) 100%);border:1px solid color-mix(in srgb,var(--accent) 30%,var(--line));border-radius:var(--radius-lg);padding:52px 48px;display:flex;justify-content:space-between;align-items:center;gap:36px;flex-wrap:wrap;position:relative;overflow:hidden}
 [data-theme="dark"] .promo-card{background:linear-gradient(135deg,var(--accent-soft) 0%,color-mix(in srgb,var(--accent) 15%,var(--accent-soft)) 100%)}
@@ -211,12 +201,10 @@ section.collection{padding:110px 0 90px}
 .promo-card p{color:var(--ink-2);font-size:15px;line-height:1.6;margin:0;max-width:480px}
 .promo-card .btn{position:relative}
 
-/* CONTACT */
 .contact{padding:100px 0 110px;text-align:center}
 .contact h2{font-size:clamp(36px,5vw,60px);margin:12px 0 14px}
 .contact .lede{margin:0 auto 28px}
 
-/* FOOTER */
 footer{background:var(--paper);border-top:1px solid var(--line);padding:64px 0 32px}
 .footer-grid{display:grid;grid-template-columns:1.6fr 1fr 1fr 1fr;gap:48px;margin-bottom:40px}
 .footer-grid h4{font-size:13px;font-weight:600;text-transform:uppercase;letter-spacing:.12em;color:var(--ink);margin-bottom:16px;font-family:var(--font-body)}
@@ -229,7 +217,6 @@ footer{background:var(--paper);border-top:1px solid var(--line);padding:64px 0 3
 .footer-bottom{display:flex;justify-content:space-between;align-items:center;gap:20px;padding-top:24px;border-top:1px solid var(--line);color:var(--muted);font-size:13px;flex-wrap:wrap}
 .footer-bottom b{color:var(--accent);font-weight:500}
 
-/* BOTTOM NAV & FAB */
 .bottom-nav{position:fixed;left:0;right:0;bottom:0;z-index:40;display:none;background:color-mix(in srgb,var(--paper) 94%,transparent);backdrop-filter:blur(16px) saturate(150%);-webkit-backdrop-filter:blur(16px) saturate(150%);border-top:1px solid var(--line);padding:6px 4px calc(6px + env(safe-area-inset-bottom,0px));box-shadow:0 -4px 24px rgba(80,55,30,.06)}
 [data-theme="dark"] .bottom-nav{box-shadow:0 -4px 24px rgba(0,0,0,.35)}
 .bottom-nav a{flex:1;display:flex;flex-direction:column;align-items:center;gap:3px;font-size:10.5px;color:var(--muted);padding:6px 0;font-weight:500;transition:color .2s}
@@ -241,7 +228,6 @@ footer{background:var(--paper);border-top:1px solid var(--line);padding:64px 0 3
 .wa-fab:hover{transform:scale(1.06) translateY(-2px);background:var(--green-d)}
 @keyframes pulse{0%{box-shadow:0 0 0 0 color-mix(in srgb,var(--green) 50%,transparent),0 12px 32px -8px color-mix(in srgb,var(--green) 55%,transparent)}70%{box-shadow:0 0 0 22px transparent,0 12px 32px -8px color-mix(in srgb,var(--green) 55%,transparent)}}
 
-/* COOKIES */
 .cookies{position:fixed;left:50%;transform:translateX(-50%);bottom:20px;z-index:55;background:var(--paper);border:1px solid var(--line);border-radius:16px;padding:18px 22px;box-shadow:var(--shadow-lg);width:calc(100% - 32px);max-width:720px;animation:slideUp .4s var(--ease)}
 .cookies[hidden]{display:none}
 .cookies-inner{display:flex;gap:18px;align-items:center;justify-content:space-between;flex-wrap:wrap}
@@ -251,7 +237,6 @@ footer{background:var(--paper);border-top:1px solid var(--line);padding:64px 0 3
 @keyframes slideUp{from{opacity:0;transform:translateX(-50%) translateY(20px)}to{opacity:1;transform:translateX(-50%) translateY(0)}}
 body.cookies-open .wa-fab{opacity:0;pointer-events:none}
 
-/* MODAL */
 .modal{position:fixed;inset:0;z-index:60;background:rgba(20,16,12,.7);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);display:none;overflow-y:auto;padding:calc(24px + env(safe-area-inset-top,0px)) 18px 24px}
 .modal.on{display:block}
 .modal-dialog{max-width:1100px;margin:auto;background:var(--bg);border-radius:24px;overflow:hidden;box-shadow:0 40px 100px rgba(0,0,0,.45);animation:modalIn .5s var(--ease);position:relative}
@@ -297,7 +282,6 @@ body.cookies-open .wa-fab{opacity:0;pointer-events:none}
 .side-cta{display:flex;flex-direction:column;gap:8px;margin-top:20px}
 .divider{height:1px;background:var(--line);margin:20px 0}
 
-/* PANO */
 .pano-wrap{position:absolute;inset:0}
 .pano{width:100%;height:100%;background-repeat:repeat-x;background-size:auto 100%;cursor:grab;touch-action:pan-y;position:relative}
 .pano:active{cursor:grabbing}
@@ -308,11 +292,9 @@ body.cookies-open .wa-fab{opacity:0;pointer-events:none}
 .tour-frame{width:100%;height:100%;border:0}
 .plan-view{width:100%;height:100%;object-fit:contain;background:var(--paper);padding:20px}
 
-/* REVEAL */
 .rv{opacity:0;transform:translateY(30px);transition:opacity .8s var(--ease),transform .8s var(--ease)}
 .rv.on{opacity:1;transform:none}
 
-/* RESPONSIVE */
 @media(max-width:960px){
   .hero-grid{grid-template-columns:1fr;gap:48px}
   .hero-visual{min-height:400px;max-width:440px;margin:0 auto;width:100%}
@@ -331,7 +313,9 @@ body.cookies-open .wa-fab{opacity:0;pointer-events:none}
   .hero h1{font-size:clamp(38px,9vw,56px)}
   .hero-trust{gap:24px}
   .hero-trust b{font-size:22px}
-  .hero-cta .btn{flex:1;min-width:140px;padding:13px 18px}
+  .hero-cta{flex-direction:column;gap:10px;margin-bottom:32px}
+  .hero-cta .btn{width:100%;justify-content:center;padding:14px 18px;min-width:0;flex:none}
+  .hero-cta .btn svg.i{font-size:17px}
   section.collection{padding:70px 0 60px}
   .tramites,.faq,.contact{padding:70px 0}
   .location{padding:70px 0}
@@ -375,7 +359,6 @@ body.cookies-open .wa-fab{opacity:0;pointer-events:none}
 <a class="skip" href="#main">Saltar al contenido</a>
 <div class="progress" id="progress"></div>
 
-<!-- SVG SPRITE -->
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
   <symbol id="i-home" viewBox="0 0 24 24"><path d="M3 9.5 12 3l9 6.5V20a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><path d="M9 22V12h6v10"/></symbol>
   <symbol id="i-building" viewBox="0 0 24 24"><rect x="4" y="2" width="16" height="20" rx="2"/><path d="M9 22v-4h6v4"/><path d="M8 6h.01M12 6h.01M16 6h.01M8 10h.01M12 10h.01M16 10h.01M8 14h.01M12 14h.01M16 14h.01"/></symbol>
@@ -606,7 +589,6 @@ body.cookies-open .wa-fab{opacity:0;pointer-events:none}
   </div>
 </footer>
 
-<!-- BOTTOM NAV -->
 <div class="bottom-nav" id="bottom-nav">
   <a href="#top" data-s="top"><svg class="i"><use href="#i-home"/></svg>Inicio</a>
   <a href="#casas" data-s="casas"><svg class="i"><use href="#i-building"/></svg>Casas</a>
@@ -619,7 +601,6 @@ body.cookies-open .wa-fab{opacity:0;pointer-events:none}
   <svg class="i fill" style="font-size:28px"><use href="#i-wa"/></svg>
 </a>
 
-<!-- COOKIES -->
 <div class="cookies" id="cookies" role="dialog" aria-live="polite" aria-label="Aviso de cookies" hidden>
   <div class="cookies-inner">
     <div>
@@ -646,26 +627,56 @@ const PAY = ["FOVISSSTE","Crédito bancario","Recursos propios"];
 
 /* ==================== DATA ==================== */
 const HOUSES = [
-  { id:1, n:"Casa 1", hue:32, price:1450000,
-    beds:3, baths:2, area:180, cars:2, status:"Nueva",
-    desc:"Casa amplia con patio, cocina integral y excelentes acabados. Iluminación natural en todos los espacios.",
-    mapa:CONFIG.ciudad, tour:"", ext:[], int:[], plano:"",
-    pano:{Sala:"",Cocina:"",Recámara:"",Patio:""} },
-  { id:2, n:"Casa 2", hue:18, price:980000,
-    beds:2, baths:1, area:120, cars:1, status:"Disponible",
-    desc:"Ideal para familia pequeña. Ubicación tranquila y cerca de escuelas, comercios y transporte.",
-    mapa:CONFIG.ciudad, tour:"", ext:[], int:[], plano:"",
-    pano:{Sala:"",Cocina:"",Recámara:""} },
-  { id:3, n:"Casa 3", hue:45, price:2100000,
-    beds:4, baths:3, area:250, cars:2, status:"Destacada",
-    desc:"Espacios generosos, cochera techada, jardín y área de servicio independiente. Perfecta para familias grandes.",
-    mapa:CONFIG.ciudad, tour:"", ext:[], int:[], plano:"",
-    pano:{Sala:"",Comedor:"",Recámara:"",Jardín:""} },
-  { id:4, n:"Casa 4", hue:8, price:1250000,
-    beds:3, baths:2, area:160, cars:2, status:"Disponible",
-    desc:"Casa de un solo nivel, lista para habitar. Excelente distribución y patio trasero con jardín.",
-    mapa:CONFIG.ciudad, tour:"", ext:[], int:[], plano:"",
-    pano:{Sala:"",Cocina:"",Patio:""} }
+  {
+    id: 1,
+    n: "Casa 1",
+    hue: 32,
+    price: 1450000,
+    beds: 3,
+    baths: 2,
+    area: 180,
+    cars: 2,
+    status: "Nueva",
+    desc: "Casa amplia con sala-comedor luminosa, recámaras espaciosas y baños completos. Excelente iluminación natural en todos los ambientes.",
+    mapa: CONFIG.ciudad,
+    tour: "",
+    ext: [
+      "img/Casa1/fachada.jpeg",
+      "img/Casa1/fachada%202.jpeg"
+    ],
+    int: [
+      "img/Casa1/sala%20comedor.jpeg",
+      "img/Casa1/sala%20comedor%202.jpeg",
+      "img/Casa1/sala%20comedor%203.jpeg",
+      "img/Casa1/recamara.jpeg",
+      "img/Casa1/recamara%202.jpeg",
+      "img/Casa1/ba%C3%B1o%201.jpeg",
+      "img/Casa1/ba%C3%B1o%202.jpeg"
+    ],
+    plano: "",
+    pano: { "Sala": "", "Cocina": "", "Recámara": "", "Patio": "" }
+  },
+  {
+    id: 2, n: "Casa 2", hue: 18, price: 980000,
+    beds: 2, baths: 1, area: 120, cars: 1, status: "Disponible",
+    desc: "Ideal para familia pequeña. Ubicación tranquila y cerca de escuelas, comercios y transporte.",
+    mapa: CONFIG.ciudad, tour: "", ext: [], int: [], plano: "",
+    pano: { Sala: "", Cocina: "", Recámara: "" }
+  },
+  {
+    id: 3, n: "Casa 3", hue: 45, price: 2100000,
+    beds: 4, baths: 3, area: 250, cars: 2, status: "Destacada",
+    desc: "Espacios generosos, cochera techada, jardín y área de servicio independiente. Perfecta para familias grandes.",
+    mapa: CONFIG.ciudad, tour: "", ext: [], int: [], plano: "",
+    pano: { Sala: "", Comedor: "", Recámara: "", Jardín: "" }
+  },
+  {
+    id: 4, n: "Casa 4", hue: 8, price: 1250000,
+    beds: 3, baths: 2, area: 160, cars: 2, status: "Disponible",
+    desc: "Casa de un solo nivel, lista para habitar. Excelente distribución y patio trasero con jardín.",
+    mapa: CONFIG.ciudad, tour: "", ext: [], int: [], plano: "",
+    pano: { Sala: "", Cocina: "", Patio: "" }
+  }
 ];
 
 /* ==================== HELPERS ==================== */
@@ -710,8 +721,8 @@ $("#promo-wa").href = wa("Hola, quiero promocionar mi casa o negocio.", CONFIG.t
 const mapsUrl = `https://www.google.com/maps/search/?api=1&query=${CONFIG.coords}`;
 $("#map-all").href = mapsUrl;
 
-$("#hero-img-1").style.backgroundImage = `url("${ph("Casa familiar", 32, 900, 1100)}")`;
-$("#hero-img-2").style.backgroundImage = `url("${ph("Interior", 45, 800, 800)}")`;
+$("#hero-img-1").style.backgroundImage = `url("img/Casa1/fachada.jpeg")`;
+$("#hero-img-2").style.backgroundImage = `url("img/Casa1/sala%20comedor.jpeg")`;
 
 /* ==================== THEME ==================== */
 $("#theme-toggle").addEventListener("click", () => {
@@ -805,6 +816,7 @@ function navGallery(dir) {
   const c = state.current;
   const arr = state.tab === "ext" ? c.ext : state.tab === "int" ? c.int : null;
   const n = arr && arr.length ? arr.length : 4;
+  if (n <= 1) return;
   state.galleryIdx = (state.galleryIdx + dir + n) % n;
   const img = $("#modal-view .big");
   if (img) {
@@ -873,7 +885,7 @@ function renderTabContent(c) {
   if (state.tab === "ext" || state.tab === "int") {
     const arr = state.tab === "ext" ? c.ext : c.int;
     const label = state.tab === "ext" ? "Exterior" : "Interior";
-    const n = Math.max(arr.length, 4);
+    const n = arr.length > 0 ? arr.length : 4;
     const src = k => pick(arr, k, `${c.n} · ${label} ${k+1}`, c.hue + k*6);
     return `<img class="big" src="${src(state.galleryIdx)}" alt="${label}">
       <button class="nav-arrow prev" aria-label="Anterior">${icon('i-chev-l')}</button>
@@ -982,7 +994,6 @@ document.querySelectorAll("[data-count]").forEach(el => {
   const t = setInterval(() => { v += Math.ceil(n/40); if (v >= n) { v = n; clearInterval(t); } el.textContent = v; }, 35);
 });
 
-/* Placeholder para enlaces legales */
 document.querySelectorAll("[data-legal]").forEach(a => {
   a.addEventListener("click", e => {
     e.preventDefault();
