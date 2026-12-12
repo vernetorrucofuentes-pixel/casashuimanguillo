@@ -7,13 +7,23 @@
 <meta name="description" content="4 casas en venta en Huimanguillo, Tabasco. $1.2 MDP. 2 recámaras, 2 baños, cochera, acabados de lujo. Recorrido 360° y contacto directo.">
 <meta name="theme-color" content="#faf7f2" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#131009" media="(prefers-color-scheme: dark)">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://casashuimanguillo.ztp.workers.dev/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="es_MX">
+<meta property="og:title" content="Casas en venta · Huimanguillo, Tabasco">
+<meta property="og:description" content="4 casas nuevas en Huimanguillo, Tabasco. 2 recámaras, 2 baños y acabados de lujo. Trato directo.">
+<meta property="og:url" content="https://casashuimanguillo.ztp.workers.dev/">
+<meta property="og:image" content="https://casashuimanguillo.ztp.workers.dev/img/Casa1/fachada.jpeg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preload" as="image" href="img/Casa1/fachada.jpeg" fetchpriority="high">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23b06520' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M3 9.5 12 3l9 6.5V20a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z'/%3E%3Cpath d='M9 22V12h6v10'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,400&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <script>
 (function(){
-  var saved = localStorage.getItem('theme');
+  var saved = null; try { saved = localStorage.getItem('theme'); } catch (e) {}
   var sys = matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
   document.documentElement.dataset.theme = saved || sys;
 })();
@@ -358,6 +368,11 @@ body.cookies-open .wa-fab{opacity:0;pointer-events:none}
 @media(prefers-reduced-motion:reduce){
   *,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;scroll-behavior:auto!important}
 }
+.legal-dialog{border:1px solid var(--line);border-radius:var(--radius);background:var(--paper);color:var(--ink);padding:28px;max-width:380px;box-shadow:var(--shadow-lg)}
+.legal-dialog::backdrop{background:rgba(20,16,12,.6);backdrop-filter:blur(4px)}
+.legal-dialog h3{font-size:22px;margin-bottom:8px}
+.legal-dialog p{color:var(--muted);margin:0 0 20px}
+.nojs{text-align:center;color:var(--muted);padding:24px 0}
 </style>
 </head>
 <body>
@@ -464,6 +479,7 @@ body.cookies-open .wa-fab{opacity:0;pointer-events:none}
         <p class="section-sub">Todas cuentan con 2 recámaras, 2 baños y acabados de primera. Toca una tarjeta para ver las fotos a detalle.</p>
       </header>
       <div class="grid" id="grid"></div>
+      <noscript><p class="nojs">Activa JavaScript para ver las casas o escríbenos directo por WhatsApp.</p></noscript>
     </div>
   </section>
 
@@ -737,6 +753,10 @@ const $$ = s => document.querySelectorAll(s);
 const wa = (t, tel = CONFIG.tel) => `https://wa.me/${tel}?text=${encodeURIComponent(t)}`;
 const money = n => "$" + n.toLocaleString("es-MX");
 const icon = (id, cls="") => `<svg class="i ${cls}"><use href="#${id}"/></svg>`;
+const ls = {
+  get: k => { try { return localStorage.getItem(k); } catch { return null; } },
+  set: (k, v) => { try { localStorage.setItem(k, v); } catch {} }
+};
 
 function ph(label, hue = 32, w = 1200, h = 800) {
   const svg = `<svg xmlns="http://www.w3.org/2000/svg" width="${w}" height="${h}" viewBox="0 0 ${w} ${h}">
@@ -762,6 +782,11 @@ function ph(label, hue = 32, w = 1200, h = 800) {
   return "data:image/svg+xml," + encodeURIComponent(svg);
 }
 const pick = (arr, i, label, hue) => arr && arr[i] ? arr[i] : ph(label, hue);
+const hasTour = c => !!(c.tour || Object.values(c.pano || {}).some(Boolean));
+document.addEventListener("error", e => {
+  const t = e.target;
+  if (t.tagName === "IMG" && !t.dataset.fb) { t.dataset.fb = "1"; t.src = ph("Foto no disponible", 32); }
+}, true);
 
 /* ==================== SETUP ==================== */
 $("#year").textContent = new Date().getFullYear();
@@ -781,19 +806,19 @@ $("#theme-toggle").addEventListener("click", () => {
   const cur = document.documentElement.dataset.theme;
   const next = cur === "dark" ? "light" : "dark";
   document.documentElement.dataset.theme = next;
-  localStorage.setItem("theme", next);
+  ls.set("theme", next);
 });
 
 /* ==================== COOKIES ==================== */
 const cookieBanner = $("#cookies");
-if (!localStorage.getItem("cookies-ok")) {
+if (!ls.get("cookies-ok")) {
   setTimeout(() => {
     cookieBanner.hidden = false;
     document.body.classList.add("cookies-open");
   }, 1200);
 }
 $("#cookie-accept").addEventListener("click", () => {
-  localStorage.setItem("cookies-ok", "1");
+  ls.set("cookies-ok", "1");
   cookieBanner.hidden = true;
   document.body.classList.remove("cookies-open");
 });
@@ -808,7 +833,7 @@ function renderGrid() {
   $("#grid").innerHTML = HOUSES.map(c => `
     <article class="card" data-id="${c.id}" tabindex="0" role="button" aria-label="Ver ${c.n}">
       <div class="card-media">
-        <img src="${pick(c.ext,0,c.n,c.hue)}" alt="${c.n}" loading="lazy">
+        <img src="${pick(c.ext,0,c.n,c.hue)}" alt="Fachada de ${c.n}" width="800" height="600" loading="lazy" decoding="async">
         ${c.status === "Nueva" ? `<span class="card-badge new">${icon('i-sparkle')}${c.status}</span>`
           : c.status === "Destacada" ? `<span class="card-badge">${icon('i-sparkle')}${c.status}</span>` : ""}
       </div>
@@ -844,17 +869,28 @@ const state = {
 };
 
 function openModal(id) {
+  if (location.hash !== `#casa-${id}`) { location.hash = `casa-${id}`; return; }
   state.current = HOUSES.find(c => c.id === id);
+  if (!state.current) return closeModal();
+  state.opener = document.activeElement;
   state.tab = "ext"; state.galleryIdx = 0;
   state.panoRoom = Object.keys(state.current.pano)[0];
   $("#modal").classList.add("on");
   document.body.style.overflow = "hidden";
+  setBackgroundInert(true);
   renderModal();
+  $(".modal-close").focus();
+}
+function setBackgroundInert(on) {
+  ["#main", "#nav", "footer", "#bottom-nav", "#fab-wa"].forEach(s => { const el = $(s); if (el) el.inert = on; });
 }
 function closeModal() {
+  if (/^#casa-/.test(location.hash)) history.replaceState(null, "", location.pathname + location.search);
   $("#modal").classList.remove("on");
   document.body.style.overflow = "";
+  setBackgroundInert(false);
   cancelAnimationFrame(state.panoRAF);
+  if (state.opener && state.opener.focus) state.opener.focus();
 }
 
 // LIGHTBOX FUNCTIONS
@@ -904,8 +940,8 @@ function renderModal() {
       <div class="modal-tabs">
         <button data-tab="ext" class="${state.tab==='ext'?'on':''}">${icon('i-camera')}Exterior</button>
         <button data-tab="int" class="${state.tab==='int'?'on':''}">${icon('i-home')}Interior</button>
-        <button data-tab="dis" class="${state.tab==='dis'?'on':''}">${icon('i-ruler')}Planos</button>
-        <button data-tab="tour" class="${state.tab==='tour'?'on':''}">${icon('i-rotate')}Vista 360°</button>
+        ${c.plano ? `<button data-tab="dis" class="${state.tab==='dis'?'on':''}">${icon('i-ruler')}Planos</button>` : ""}
+        ${hasTour(c) ? `<button data-tab="tour" class="${state.tab==='tour'?'on':''}">${icon('i-rotate')}Vista 360°</button>` : ""}
       </div>
     </div>
     <div class="modal-body">
@@ -960,7 +996,7 @@ function renderTabContent(c) {
       <button class="nav-arrow prev" aria-label="Anterior">${icon('i-chev-l')}</button>
       <button class="nav-arrow next" aria-label="Siguiente">${icon('i-chev-r')}</button>
       <div class="thumbs">
-        ${Array.from({length:n}, (_,k) => `<img src="${src(k)}" data-k="${k}" class="${k===state.galleryIdx?'on':''}" alt="">`).join("")}
+        ${Array.from({length:n}, (_,k) => `<img src="${src(k)}" data-k="${k}" class="${k===state.galleryIdx?'on':''}" alt="Foto ${k+1}" loading="lazy" decoding="async">`).join("")}
       </div>`;
   }
   if (state.tab === "dis") {
@@ -1013,7 +1049,7 @@ function initPano() {
   const applyBg = () => {
     p.style.backgroundImage = `url("${c.pano[state.panoRoom] || ph(c.n + ' · ' + state.panoRoom, c.hue + 10, 2400, 800)}")`;
   };
-  applyBg(); state.panoX = 0; state.panoAuto = true;
+  applyBg(); state.panoX = 0; state.panoAuto = !matchMedia("(prefers-reduced-motion: reduce)").matches;
 
   p.onpointerdown = e => {
     state.panoDrag = true; state.panoAuto = false;
@@ -1063,12 +1099,38 @@ document.querySelectorAll("[data-count]").forEach(el => {
   const t = setInterval(() => { v += Math.ceil(n/40); if (v >= n) { v = n; clearInterval(t); } el.textContent = v; }, 35);
 });
 
-document.querySelectorAll("[data-legal]").forEach(a => {
-  a.addEventListener("click", e => {
-    e.preventDefault();
-    alert("Documento legal en preparación.\n\nPara consultas escribe por WhatsApp.");
-  });
+const legal = document.createElement("dialog");
+legal.className = "legal-dialog";
+legal.innerHTML = `<h3>Documento en preparación</h3><p>Para cualquier consulta escríbenos por WhatsApp.</p><form method="dialog"><button class="btn btn-primary btn-sm">Entendido</button></form>`;
+document.body.appendChild(legal);
+$$("[data-legal]").forEach(a => a.addEventListener("click", e => { e.preventDefault(); legal.showModal(); }));
+
+/* ==================== RUTAS (#casa-N) ==================== */
+function route() {
+  const m = /^#casa-(\d+)$/.exec(location.hash);
+  if (m) openModal(+m[1]);
+  else if ($("#modal").classList.contains("on")) closeModal();
+}
+addEventListener("hashchange", route);
+route();
+
+/* ==================== SEO: DATOS ESTRUCTURADOS ==================== */
+const ld = document.createElement("script");
+ld.type = "application/ld+json";
+ld.textContent = JSON.stringify({
+  "@context": "https://schema.org",
+  "@graph": HOUSES.map(c => ({
+    "@type": "House",
+    name: c.n, description: c.desc,
+    numberOfBedrooms: c.beds, numberOfBathroomsTotal: c.baths,
+    floorSize: { "@type": "QuantitativeValue", value: c.area, unitCode: "MTK" },
+    address: { "@type": "PostalAddress", addressLocality: "Huimanguillo", addressRegion: "Tabasco", addressCountry: "MX" },
+    image: c.ext[0] ? new URL(c.ext[0], location.href).href : undefined,
+    url: new URL("#casa-" + c.id, location.href).href,
+    offers: { "@type": "Offer", price: c.price, priceCurrency: "MXN", availability: "https://schema.org/InStock" }
+  }))
 });
+document.head.appendChild(ld);
 </script>
 </body>
 </html>
