@@ -1,26 +1,32 @@
 <!doctype html>
-<html lang="es"><head><meta charset="utf-8">
+<html lang="es">
+<head>
+<meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Casas en venta · Huimanguillo, Tabasco — Casas Familia</title>
-<meta name="description" content="Cuatro casas familiares en venta directa en Huimanguillo, Tabasco. Recorrido 360°, planos, galería y contacto por WhatsApp sin intermediarios. FOVISSSTE, crédito bancario y recursos propios.">
-<meta property="og:title" content="Casas Familia · Huimanguillo, Tabasco">
-<meta property="og:description" content="Casas en venta directa con recorrido 360°, planos y trato directo con el dueño.">
-<meta property="og:type" content="website">
-<meta name="theme-color" content="#fbf8f2">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%23b06520'/%3E%3Cpath d='M25 70 V45 L50 28 L75 45 V70 M40 70 V55 H60 V70' fill='none' stroke='%23fff' stroke-width='5' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+<title>Casas en venta · Huimanguillo, Tabasco</title>
+<meta name="description" content="4 casas en venta directa en Huimanguillo, Tabasco. Recorrido 360°, galería y contacto directo por WhatsApp. FOVISSSTE, crédito bancario y pago de contado.">
+<meta name="theme-color" content="#faf7f2" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#131009" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23b06520' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M3 9.5 12 3l9 6.5V20a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z'/%3E%3Cpath d='M9 22V12h6v10'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,400;1,9..144,500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
-<script type="application/ld+json">
-{"@context":"https://schema.org","@type":"RealEstateAgent","name":"Casas Familia","areaServed":"Huimanguillo, Tabasco","description":"Venta directa de casas familiares"}
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,400&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<script>
+(function(){
+  var saved = localStorage.getItem('theme');
+  var sys = matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+  document.documentElement.dataset.theme = saved || sys;
+})();
 </script>
 <style>
+/* ============ THEME ============ */
 :root{
-  --bg:#fbf8f2; --paper:#fff; --ink:#1a1612; --ink-2:#4a4038; --muted:#756a5b;
-  --line:#ece3d5; --line-2:#f5efe4;
-  --accent:#b06520; --accent-2:#8a4d13; --accent-soft:#f7ecd9; --gold:#c8964a;
+  --bg:#faf7f2; --paper:#ffffff; --paper-2:#f5efe4;
+  --ink:#171310; --ink-2:#4a3f34; --muted:#7a6d5e;
+  --line:#ece2d1; --line-2:#f5ede0;
+  --accent:#b06520; --accent-2:#8a4d13; --accent-soft:#f7ecd9;
   --green:#1a9c52; --green-d:#158042; --red:#d04a3a;
-  --radius:20px; --radius-sm:12px; --radius-lg:28px;
+  --radius:20px; --radius-sm:12px; --radius-lg:26px;
   --shadow-sm:0 1px 2px rgba(80,55,30,.05),0 2px 8px rgba(80,55,30,.04);
   --shadow:0 4px 12px rgba(80,55,30,.06),0 12px 32px rgba(80,55,30,.08);
   --shadow-lg:0 20px 60px -15px rgba(80,55,30,.22);
@@ -29,36 +35,65 @@
   --font-body:'Inter',system-ui,sans-serif;
   color-scheme:light;
 }
+[data-theme="dark"]{
+  --bg:#131009; --paper:#1c1811; --paper-2:#241f16;
+  --ink:#f2ead9; --ink-2:#c4b8a4; --muted:#8d8271;
+  --line:#2c2619; --line-2:#221d13;
+  --accent:#e0a05a; --accent-2:#f0b876; --accent-soft:#332818;
+  --green:#2ecc71; --green-d:#27ae60; --red:#ef6b5b;
+  --shadow-sm:0 1px 2px rgba(0,0,0,.3),0 2px 8px rgba(0,0,0,.25);
+  --shadow:0 4px 12px rgba(0,0,0,.3),0 12px 32px rgba(0,0,0,.35);
+  --shadow-lg:0 20px 60px -15px rgba(0,0,0,.6);
+  color-scheme:dark;
+}
 *,*::before,*::after{box-sizing:border-box}
 html{scroll-behavior:smooth;scroll-padding-top:80px;-webkit-text-size-adjust:100%}
-body{margin:0;background:var(--bg);color:var(--ink);font:400 16px/1.6 var(--font-body);-webkit-font-smoothing:antialiased;overflow-x:hidden}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 16px/1.6 var(--font-body);-webkit-font-smoothing:antialiased;overflow-x:hidden;transition:background-color .3s var(--ease),color .3s var(--ease)}
 img{display:block;max-width:100%}
 a{color:inherit;text-decoration:none}
 button{font:inherit;cursor:pointer;background:none;border:0;color:inherit}
 :focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:4px}
-h1,h2,h3,h4{font-family:var(--font-display);font-weight:500;margin:0;line-height:1.08;letter-spacing:-.015em;font-optical-sizing:auto}
+h1,h2,h3,h4{font-family:var(--font-display);font-weight:500;margin:0;line-height:1.08;letter-spacing:-.015em}
 h1 em,h2 em{font-style:italic;color:var(--accent);font-weight:400}
-.skip{position:fixed;left:-9999px;top:10px;z-index:999;background:var(--ink);color:#fff;padding:10px 16px;border-radius:8px}
+
+/* ============ ICONS ============ */
+svg.i{display:inline-block;width:1em;height:1em;stroke:currentColor;fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;vertical-align:middle;flex-shrink:0;overflow:visible}
+svg.i.fill{fill:currentColor;stroke:none}
+svg.i.lg{width:1.4em;height:1.4em}
+
+/* ============ LAYOUT ============ */
+.skip{position:fixed;left:-9999px;top:10px;z-index:999;background:var(--ink);color:var(--bg);padding:10px 16px;border-radius:8px}
 .skip:focus{left:10px}
 .progress{position:fixed;top:0;left:0;right:0;height:2px;background:var(--accent);transform:scaleX(0);transform-origin:left;z-index:100;transition:transform .1s linear;pointer-events:none}
+.wrap{max-width:1200px;margin:auto;padding:0 28px;position:relative}
 
-/* ==== NAV ==== */
+/* ============ NAV ============ */
 #nav{position:fixed;top:0;left:0;right:0;z-index:20;display:flex;align-items:center;justify-content:space-between;padding:20px 28px;padding-top:calc(20px + env(safe-area-inset-top,0px));transition:padding .35s var(--ease),background .35s var(--ease),border-color .35s var(--ease);border-bottom:1px solid transparent}
-#nav.scrolled{background:rgba(251,248,242,.82);backdrop-filter:blur(16px) saturate(150%);-webkit-backdrop-filter:blur(16px) saturate(150%);border-bottom-color:var(--line);padding-top:calc(12px + env(safe-area-inset-top,0px));padding-bottom:12px}
-.brand{display:flex;align-items:center;gap:10px;font-family:var(--font-display);font-size:19px;color:var(--ink);letter-spacing:-.02em;font-weight:500}
-.brand-mark{width:34px;height:34px;border-radius:10px;background:var(--accent);color:#fff;display:grid;place-items:center;font-size:15px;font-weight:600;box-shadow:0 4px 14px -4px var(--accent)}
-.brand-text b{color:var(--accent);font-weight:500}
+#nav.scrolled{background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(16px) saturate(150%);-webkit-backdrop-filter:blur(16px) saturate(150%);border-bottom-color:var(--line);padding-top:calc(12px + env(safe-area-inset-top,0px));padding-bottom:12px}
+.brand{display:flex;align-items:center;gap:10px;font-family:var(--font-display);font-size:19px;color:var(--ink);letter-spacing:-.02em;font-weight:500;line-height:1.1}
+.brand-mark{width:36px;height:36px;border-radius:10px;background:var(--accent);color:#fff;display:grid;place-items:center;font-size:18px;box-shadow:0 6px 18px -6px var(--accent);flex-shrink:0}
+[data-theme="dark"] .brand-mark{color:#1a1208}
+.brand-text{display:flex;flex-direction:column}
+.brand-text small{font-family:var(--font-body);font-size:10.5px;color:var(--muted);letter-spacing:.14em;text-transform:uppercase;font-weight:500;margin-top:2px}
 .nav-links{display:flex;gap:32px}
 .nav-links a{font-size:14.5px;color:var(--ink-2);font-weight:500;transition:color .2s}
 .nav-links a:hover{color:var(--accent)}
+.nav-actions{display:flex;gap:10px;align-items:center}
 
-/* ==== BUTTONS ==== */
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:12px 22px;border-radius:99px;border:1px solid transparent;font:500 14.5px/1 var(--font-body);cursor:pointer;transition:.28s var(--ease);white-space:nowrap;letter-spacing:.005em}
+/* ============ THEME TOGGLE ============ */
+.theme-toggle{width:40px;height:40px;border-radius:50%;border:1px solid var(--line);background:var(--paper);color:var(--ink-2);display:grid;place-items:center;font-size:18px;transition:.3s var(--ease)}
+.theme-toggle:hover{border-color:var(--accent);color:var(--accent);transform:rotate(-12deg)}
+[data-theme="light"] .icon-sun{display:none}
+[data-theme="dark"] .icon-moon{display:none}
+
+/* ============ BUTTONS ============ */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:12px 22px;border-radius:99px;border:1px solid transparent;font:500 14.5px/1 var(--font-body);cursor:pointer;transition:.28s var(--ease);white-space:nowrap}
+.btn svg.i{font-size:16px}
 .btn-sm{padding:9px 16px;font-size:13.5px}
 .btn-lg{padding:16px 32px;font-size:16px}
 .btn-block{width:100%}
-.btn-primary{background:var(--ink);color:#fff;border-color:var(--ink)}
-.btn-primary:hover{background:var(--accent);border-color:var(--accent);transform:translateY(-1px);box-shadow:0 10px 24px -8px var(--accent)}
+.btn-primary{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.btn-primary:hover{background:var(--accent);border-color:var(--accent);color:#fff;transform:translateY(-1px);box-shadow:0 10px 24px -8px var(--accent)}
 .btn-ghost{background:transparent;color:var(--ink);border-color:var(--line)}
 .btn-ghost:hover{background:var(--paper);border-color:var(--ink-2)}
 .btn-wa{background:var(--green);color:#fff;border-color:var(--green)}
@@ -66,72 +101,60 @@ h1 em,h2 em{font-style:italic;color:var(--accent);font-weight:400}
 .btn-outline{background:transparent;border-color:var(--accent);color:var(--accent)}
 .btn-outline:hover{background:var(--accent);color:#fff}
 
-/* ==== HERO ==== */
-.hero{position:relative;padding:140px 0 60px;overflow:hidden}
-.hero::before{content:"";position:absolute;inset:0;background:radial-gradient(ellipse 60% 50% at 20% 10%,#f6e6c8 0%,transparent 60%),radial-gradient(ellipse 50% 40% at 90% 90%,#f0dfc0 0%,transparent 55%);opacity:.8;pointer-events:none}
-.hero::after{content:"";position:absolute;inset:0;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2'/%3E%3CfeColorMatrix values='0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 .55 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");opacity:.05;pointer-events:none;mix-blend-mode:multiply}
-.wrap{max-width:1200px;margin:auto;padding:0 28px;position:relative}
+/* ============ HERO ============ */
+.hero{position:relative;padding:140px 0 70px;overflow:hidden}
+.hero::before{content:"";position:absolute;inset:0;background:radial-gradient(ellipse 60% 50% at 20% 10%,color-mix(in srgb,var(--accent) 18%,transparent),transparent 60%),radial-gradient(ellipse 50% 40% at 90% 90%,color-mix(in srgb,var(--accent) 12%,transparent),transparent 55%);pointer-events:none;opacity:.7}
 .hero-grid{display:grid;grid-template-columns:1.1fr 1fr;gap:64px;align-items:center;position:relative}
-.eyebrow{display:inline-block;font-size:12px;font-weight:500;letter-spacing:.22em;text-transform:uppercase;color:var(--accent);margin-bottom:18px}
+.eyebrow{display:inline-flex;align-items:center;gap:8px;font-size:12px;font-weight:600;letter-spacing:.22em;text-transform:uppercase;color:var(--accent);margin-bottom:20px}
+.eyebrow::before{content:"";width:24px;height:1px;background:var(--accent)}
 .hero h1{font-size:clamp(42px,6.2vw,84px);margin:0 0 22px;letter-spacing:-.025em}
-.lede{font-size:clamp(16px,1.4vw,18.5px);color:var(--ink-2);max-width:520px;line-height:1.55;margin:0 0 32px}
+.lede{font-size:clamp(16px,1.4vw,18.5px);color:var(--ink-2);max-width:520px;line-height:1.6;margin:0 0 32px}
 .hero-cta{display:flex;gap:12px;flex-wrap:wrap;margin-bottom:44px}
 .hero-trust{display:flex;gap:36px;flex-wrap:wrap;padding-top:28px;border-top:1px solid var(--line)}
 .hero-trust div{display:flex;flex-direction:column;gap:2px}
 .hero-trust b{font-family:var(--font-display);font-size:28px;font-weight:500;color:var(--ink);line-height:1;letter-spacing:-.02em}
 .hero-trust span{font-size:12.5px;color:var(--muted);font-weight:500}
 .hero-visual{position:relative;aspect-ratio:1/1.05;min-height:480px}
-.hero-img{position:absolute;border-radius:24px;background-size:cover;background-position:center;box-shadow:var(--shadow-lg)}
+.hero-img{position:absolute;border-radius:24px;background-size:cover;background-position:center;box-shadow:var(--shadow-lg);border:1px solid var(--line)}
 .hero-img-1{width:76%;aspect-ratio:4/5;top:0;right:0;animation:floatA 8s ease-in-out infinite}
 .hero-img-2{width:54%;aspect-ratio:1;bottom:2%;left:0;border:6px solid var(--bg);animation:floatB 8s ease-in-out infinite}
 .hero-tag{position:absolute;bottom:14%;right:-6px;background:var(--paper);padding:14px 20px;border-radius:14px;box-shadow:var(--shadow-lg);display:flex;gap:12px;align-items:center;border:1px solid var(--line);animation:floatC 8s ease-in-out infinite}
-.hero-tag .dot{width:10px;height:10px;border-radius:50%;background:var(--green);box-shadow:0 0 0 4px rgba(26,156,82,.18)}
+.hero-tag .dot{width:10px;height:10px;border-radius:50%;background:var(--green);box-shadow:0 0 0 4px color-mix(in srgb,var(--green) 22%,transparent)}
 .hero-tag b{font-size:13.5px;font-weight:600;display:block;line-height:1.2}
 .hero-tag small{font-size:11.5px;color:var(--muted)}
 @keyframes floatA{50%{transform:translateY(-10px)}}
 @keyframes floatB{50%{transform:translateY(8px)}}
 @keyframes floatC{50%{transform:translateY(-6px)}}
 
-/* ==== TRUST STRIP ==== */
+/* ============ TRUST STRIP ============ */
 .trust{padding:20px 0;border-block:1px solid var(--line);background:var(--paper)}
 .trust-inner{display:flex;gap:32px;align-items:center;flex-wrap:wrap;justify-content:center;font-size:13.5px;color:var(--muted)}
 .trust-inner>span:first-child{font-weight:600;color:var(--ink);letter-spacing:.02em}
 .trust-inner i{font-style:normal;display:inline-flex;align-items:center;gap:6px;color:var(--ink-2);font-weight:500}
-.trust-inner i::before{color:var(--green);font-weight:700}
-.trust-inner i.no{color:var(--muted);opacity:.75}
-.trust-inner i.no::before{content:"✕";color:var(--red)}
-.trust-inner i:not(.no)::before{content:"✓"}
+.trust-inner i svg{color:var(--green);font-size:14px}
+.trust-inner i.no{color:var(--muted);opacity:.7}
+.trust-inner i.no svg{color:var(--red)}
 
-/* ==== SECTION HEAD ==== */
+/* ============ SECTION HEAD ============ */
 .section-head{display:flex;justify-content:space-between;align-items:flex-end;gap:32px;margin-bottom:48px;flex-wrap:wrap}
-.section-head h2{font-size:clamp(32px,4.4vw,52px);letter-spacing:-.025em}
+.section-head h2{font-size:clamp(32px,4.4vw,52px);letter-spacing:-.025em;margin-top:8px}
 .section-head.center{display:block;text-align:center;margin-bottom:56px}
-.section-head.center h2{max-width:680px;margin:0 auto}
+.section-head.center h2{max-width:680px;margin:8px auto 0}
 .section-sub{color:var(--muted);font-size:15.5px;max-width:440px;line-height:1.6;margin:0}
 section.collection{padding:110px 0 90px}
 
-/* ==== FILTERS ==== */
-.filters{display:flex;gap:10px;margin-bottom:36px;flex-wrap:wrap;align-items:center;background:var(--paper);border:1px solid var(--line);border-radius:16px;padding:10px;box-shadow:var(--shadow-sm)}
-.filter-search{flex:1;min-width:220px;display:flex;align-items:center;gap:10px;padding:8px 14px;border-radius:10px;background:var(--line-2)}
-.filter-search input{border:0;background:transparent;outline:0;font:inherit;font-size:14.5px;width:100%;color:var(--ink)}
-.filter-search input::placeholder{color:var(--muted)}
-.filters select{appearance:none;background:transparent;border:1px solid transparent;padding:10px 32px 10px 14px;border-radius:10px;font:500 14px var(--font-body);color:var(--ink-2);cursor:pointer;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='10' height='6' viewBox='0 0 10 6'%3E%3Cpath d='M1 1l4 4 4-4' stroke='%23756a5b' stroke-width='1.5' fill='none' stroke-linecap='round'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 12px center;transition:background-color .2s}
-.filters select:hover{background-color:var(--line-2)}
-
-/* ==== GRID / CARDS ==== */
+/* ============ CARDS ============ */
 .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(310px,1fr));gap:24px}
 .card{background:var(--paper);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;cursor:pointer;transition:.45s var(--ease);position:relative;display:flex;flex-direction:column}
 .card:hover{transform:translateY(-6px);border-color:var(--accent);box-shadow:var(--shadow-lg)}
 .card-media{aspect-ratio:4/3;overflow:hidden;position:relative;background:var(--line-2)}
 .card-media img{width:100%;height:100%;object-fit:cover;transition:.7s var(--ease)}
 .card:hover .card-media img{transform:scale(1.06)}
-.card-badge{position:absolute;top:14px;left:14px;padding:5px 12px;background:rgba(255,255,255,.92);backdrop-filter:blur(8px);border-radius:99px;font-size:11.5px;font-weight:600;letter-spacing:.04em;text-transform:uppercase;color:var(--accent-2);box-shadow:0 2px 8px rgba(0,0,0,.08)}
-.card-badge.new{background:var(--accent);color:#fff}
-.card-fav{position:absolute;top:14px;right:14px;width:38px;height:38px;border-radius:50%;background:rgba(255,255,255,.92);backdrop-filter:blur(8px);display:grid;place-items:center;font-size:18px;color:var(--muted);transition:.25s;box-shadow:0 2px 8px rgba(0,0,0,.08)}
-.card-fav:hover{background:#fff;color:var(--red);transform:scale(1.08)}
-.card-fav.on{color:var(--red)}
-.card-fav.on::before{content:"♥"}
-.card-fav:not(.on)::before{content:"♡"}
+.card-badge{position:absolute;top:14px;left:14px;padding:6px 12px;background:color-mix(in srgb,var(--paper) 92%,transparent);backdrop-filter:blur(8px);border-radius:99px;font-size:11px;font-weight:600;letter-spacing:.05em;text-transform:uppercase;color:var(--accent-2);box-shadow:0 2px 8px rgba(0,0,0,.08);display:inline-flex;align-items:center;gap:6px;border:1px solid var(--line)}
+.card-badge svg{font-size:12px}
+.card-badge.new{background:var(--accent);color:#fff;border-color:var(--accent)}
+[data-theme="dark"] .card-badge{background:rgba(0,0,0,.55);color:var(--accent)}
+[data-theme="dark"] .card-badge.new{background:var(--accent);color:#1a1208}
 .card-body{padding:20px 22px 22px;display:flex;flex-direction:column;gap:14px;flex:1}
 .card-top{display:flex;justify-content:space-between;align-items:flex-start;gap:12px}
 .card h3{font-size:24px;font-weight:500;letter-spacing:-.015em}
@@ -139,52 +162,44 @@ section.collection{padding:110px 0 90px}
 .card-desc{color:var(--muted);font-size:14px;margin:0;line-height:1.55;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
 .card-specs{display:flex;gap:16px;flex-wrap:wrap;color:var(--ink-2);font-size:13px;font-weight:500;padding-top:14px;border-top:1px solid var(--line-2);margin-top:auto}
 .card-specs span{display:inline-flex;align-items:center;gap:5px}
+.card-specs svg{color:var(--accent);font-size:15px}
 .card-foot{display:flex;justify-content:space-between;align-items:center;font-size:13px;color:var(--accent);font-weight:500;padding-top:2px}
-.card-foot .status{color:var(--muted);font-size:12px;font-weight:400}
-.empty{text-align:center;padding:60px 20px;color:var(--muted)}
-.empty p{margin:0 0 16px}
+.card-foot .cta{display:inline-flex;align-items:center;gap:6px;transition:gap .25s var(--ease)}
+.card:hover .card-foot .cta{gap:10px}
 
-/* ==== WHY ==== */
-.why{padding:100px 0;background:var(--paper);border-block:1px solid var(--line)}
-.why-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:20px}
-.why-card{padding:28px 24px;border-radius:16px;background:var(--bg);border:1px solid var(--line);transition:.35s var(--ease)}
-.why-card:hover{transform:translateY(-4px);border-color:var(--accent);box-shadow:var(--shadow)}
-.why-icon{font-size:26px;margin-bottom:14px;display:inline-block;padding:10px;background:var(--accent-soft);border-radius:12px;line-height:1}
-.why-card h3{font-size:20px;margin-bottom:8px;font-weight:500}
-.why-card p{margin:0;color:var(--muted);font-size:14px;line-height:1.6}
+/* ============ TRÁMITES (reemplaza "nuestra promesa") ============ */
+.tramites{padding:100px 0;background:var(--paper);border-block:1px solid var(--line)}
+.tram-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:20px}
+.tram-card{padding:32px 26px;border-radius:18px;background:var(--bg);border:1px solid var(--line);transition:.35s var(--ease);position:relative;overflow:hidden}
+.tram-card::before{content:"";position:absolute;top:0;left:0;right:0;height:2px;background:linear-gradient(90deg,transparent,var(--accent),transparent);opacity:0;transition:opacity .3s}
+.tram-card:hover{transform:translateY(-4px);border-color:var(--accent);box-shadow:var(--shadow)}
+.tram-card:hover::before{opacity:1}
+.tram-icon{width:48px;height:48px;border-radius:12px;background:var(--accent-soft);color:var(--accent);display:grid;place-items:center;font-size:22px;margin-bottom:16px}
+.tram-card h3{font-size:19px;margin-bottom:8px;font-weight:500;letter-spacing:-.01em}
+.tram-card p{margin:0;color:var(--muted);font-size:14px;line-height:1.6}
 
-/* ==== TESTIMONIALS ==== */
-.testi{padding:100px 0}
-.testi-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:20px}
-.testi-card{background:var(--paper);border:1px solid var(--line);border-radius:16px;padding:28px 26px;margin:0;transition:.35s var(--ease)}
-.testi-card:hover{border-color:var(--accent);box-shadow:var(--shadow)}
-.testi-card blockquote{margin:0 0 20px;font-size:15.5px;line-height:1.65;color:var(--ink-2);font-family:var(--font-display);font-weight:400;font-style:italic;letter-spacing:-.005em}
-.testi-card figcaption{display:flex;align-items:center;gap:12px}
-.avatar{width:42px;height:42px;border-radius:50%;background:var(--accent-soft);color:var(--accent-2);display:grid;place-items:center;font-weight:600;font-size:13.5px;font-family:var(--font-body)}
-.testi-card b{display:block;font-size:14px;font-weight:600}
-.testi-card small{font-size:12.5px;color:var(--muted)}
+/* ============ LOCATION ============ */
+.location{padding:100px 0}
+.loc-grid{display:grid;grid-template-columns:1fr 1.1fr;gap:56px;align-items:center}
+.loc-text h2{font-size:clamp(30px,3.8vw,44px);margin:10px 0 16px}
+.loc-text>p{color:var(--muted);font-size:15.5px;max-width:440px;margin:0 0 24px;line-height:1.65}
+.loc-coords{display:inline-flex;align-items:center;gap:10px;padding:10px 16px;background:var(--paper);border:1px solid var(--line);border-radius:12px;font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:13px;color:var(--ink-2);margin-bottom:24px;box-shadow:var(--shadow-sm)}
+.loc-coords svg{color:var(--accent);font-size:16px}
+.loc-list{list-style:none;padding:0;margin:0 0 28px;display:flex;flex-direction:column;gap:10px}
+.loc-list li{color:var(--ink-2);font-size:14.5px;font-weight:500;display:flex;align-items:center;gap:8px}
+.loc-list svg{color:var(--green);font-size:16px}
+.map-wrap{position:relative;border-radius:24px;overflow:hidden;border:1px solid var(--line);box-shadow:var(--shadow);aspect-ratio:4/3;background:var(--paper-2)}
+.map-wrap iframe{width:100%;height:100%;border:0;display:block}
+[data-theme="dark"] .map-wrap iframe{filter:invert(.92) hue-rotate(180deg) brightness(.85) contrast(.95)}
+.map-wrap::after{content:"";position:absolute;inset:0;pointer-events:none;box-shadow:inset 0 0 0 1px color-mix(in srgb,var(--line) 80%,transparent);border-radius:24px}
+.map-attr{position:absolute;bottom:8px;right:12px;font-size:10px;color:var(--muted);background:color-mix(in srgb,var(--paper) 85%,transparent);padding:2px 8px;border-radius:6px;backdrop-filter:blur(4px)}
+.map-attr a{color:var(--accent)}
+[data-theme="dark"] .map-attr{background:rgba(0,0,0,.7)}
 
-/* ==== LOCATION ==== */
-.location{padding:100px 0;background:var(--paper);border-block:1px solid var(--line)}
-.loc-grid{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:center}
-.loc-text h2{font-size:clamp(30px,3.8vw,44px);margin-bottom:16px}
-.loc-text p{color:var(--muted);font-size:15.5px;max-width:440px;margin:0 0 20px;line-height:1.65}
-.loc-list{list-style:none;padding:0;margin:0 0 28px;display:flex;flex-direction:column;gap:8px}
-.loc-list li{color:var(--ink-2);font-size:14.5px;font-weight:500}
-.loc-map{aspect-ratio:1;border-radius:24px;overflow:hidden;position:relative;border:1px solid var(--line);box-shadow:var(--shadow);background:
-  repeating-linear-gradient(0deg,transparent 0 39px,rgba(120,90,50,.06) 39px 40px),
-  repeating-linear-gradient(90deg,transparent 0 39px,rgba(120,90,50,.06) 39px 40px),
-  linear-gradient(135deg,#f5ecdc,#ece0cc)}
-.map-art{position:absolute;inset:0;display:grid;place-items:center}
-.pin{width:32px;height:32px;border-radius:50% 50% 50% 0;background:var(--accent);transform:rotate(-45deg);position:relative;box-shadow:0 10px 24px -6px var(--accent);animation:bob 2s ease-in-out infinite}
-.pin::after{content:"";position:absolute;inset:9px;background:#fff;border-radius:50%}
-.map-label{position:absolute;bottom:20px;left:20px;background:rgba(255,255,255,.95);padding:8px 14px;border-radius:99px;font-size:12.5px;font-weight:500;box-shadow:0 2px 8px rgba(0,0,0,.08)}
-@keyframes bob{50%{transform:rotate(-45deg) translateY(-6px)}}
-
-/* ==== FAQ ==== */
-.faq{padding:100px 0}
+/* ============ FAQ ============ */
+.faq{padding:100px 0;background:var(--paper);border-block:1px solid var(--line)}
 .faq-list{max-width:760px;margin:0 auto;display:flex;flex-direction:column;gap:10px}
-.faq details{background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:0;transition:.3s var(--ease)}
+.faq details{background:var(--bg);border:1px solid var(--line);border-radius:14px;transition:.3s var(--ease)}
 .faq details[open]{border-color:var(--accent);box-shadow:var(--shadow-sm)}
 .faq summary{cursor:pointer;padding:20px 24px;font-weight:500;font-size:15.5px;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:16px}
 .faq summary::-webkit-details-marker{display:none}
@@ -192,114 +207,109 @@ section.collection{padding:110px 0 90px}
 .faq details[open] summary::after{transform:rotate(45deg)}
 .faq details p{margin:0;padding:0 24px 22px;color:var(--muted);font-size:14.5px;line-height:1.65}
 
-/* ==== PROMO ==== */
+/* ============ PROMO ============ */
 .promo{padding:70px 0}
-.promo-card{background:linear-gradient(135deg,var(--accent-soft) 0%,#f3ddb6 100%);border:1px solid #ecd3a1;border-radius:var(--radius-lg);padding:52px 48px;display:flex;justify-content:space-between;align-items:center;gap:36px;flex-wrap:wrap;position:relative;overflow:hidden}
-.promo-card::before{content:"";position:absolute;inset:0;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2'/%3E%3CfeColorMatrix values='0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 .5 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");opacity:.06;mix-blend-mode:multiply;pointer-events:none}
+.promo-card{background:linear-gradient(135deg,var(--accent-soft) 0%,color-mix(in srgb,var(--accent) 25%,var(--accent-soft)) 100%);border:1px solid color-mix(in srgb,var(--accent) 30%,var(--line));border-radius:var(--radius-lg);padding:52px 48px;display:flex;justify-content:space-between;align-items:center;gap:36px;flex-wrap:wrap;position:relative;overflow:hidden}
+[data-theme="dark"] .promo-card{background:linear-gradient(135deg,var(--accent-soft) 0%,color-mix(in srgb,var(--accent) 15%,var(--accent-soft)) 100%)}
 .promo-card>div{position:relative;max-width:560px}
 .promo-card .eyebrow{color:var(--accent-2)}
-.promo-card h2{font-size:clamp(26px,3.4vw,38px);margin-bottom:10px;letter-spacing:-.02em}
+.promo-card h2{font-size:clamp(26px,3.4vw,38px);margin:8px 0 10px;letter-spacing:-.02em}
 .promo-card p{color:var(--ink-2);font-size:15px;line-height:1.6;margin:0;max-width:480px}
 .promo-card .btn{position:relative}
 
-/* ==== CONTACT ==== */
+/* ============ CONTACT ============ */
 .contact{padding:100px 0 110px;text-align:center}
-.contact h2{font-size:clamp(36px,5vw,60px);margin-bottom:14px}
+.contact h2{font-size:clamp(36px,5vw,60px);margin:12px 0 14px}
 .contact .lede{margin:0 auto 28px}
 .center{text-align:center}
 
-/* ==== FOOTER ==== */
+/* ============ FOOTER ============ */
 footer{background:var(--paper);border-top:1px solid var(--line);padding:64px 0 32px}
-.footer-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr 1fr;gap:48px;margin-bottom:48px}
-.footer-grid h4{font-size:13.5px;font-weight:600;text-transform:uppercase;letter-spacing:.12em;color:var(--ink);margin-bottom:16px;font-family:var(--font-body)}
+.footer-grid{display:grid;grid-template-columns:1.6fr 1fr 1fr 1fr;gap:48px;margin-bottom:48px}
+.footer-grid h4{font-size:13px;font-weight:600;text-transform:uppercase;letter-spacing:.12em;color:var(--ink);margin-bottom:16px;font-family:var(--font-body)}
 .footer-grid a{display:block;color:var(--muted);font-size:14px;margin-bottom:10px;transition:color .2s}
 .footer-grid a:hover{color:var(--accent)}
-.footer-desc{color:var(--muted);font-size:14px;line-height:1.6;margin:16px 0 0;max-width:280px}
+.footer-desc{color:var(--muted);font-size:14px;line-height:1.6;margin:16px 0 0;max-width:300px}
 .footer-bottom{display:flex;justify-content:space-between;align-items:center;gap:20px;padding-top:28px;border-top:1px solid var(--line);color:var(--muted);font-size:13px;flex-wrap:wrap}
 .footer-bottom b{color:var(--accent);font-weight:500}
 
-/* ==== BOTTOM NAV & FAB ==== */
-.bottom-nav{position:fixed;left:0;right:0;bottom:0;z-index:40;display:none;background:rgba(255,255,255,.94);backdrop-filter:blur(16px) saturate(150%);-webkit-backdrop-filter:blur(16px) saturate(150%);border-top:1px solid var(--line);padding:6px 4px calc(6px + env(safe-area-inset-bottom,0px));box-shadow:0 -4px 24px rgba(80,55,30,.06)}
+/* ============ BOTTOM NAV & FAB ============ */
+.bottom-nav{position:fixed;left:0;right:0;bottom:0;z-index:40;display:none;background:color-mix(in srgb,var(--paper) 94%,transparent);backdrop-filter:blur(16px) saturate(150%);-webkit-backdrop-filter:blur(16px) saturate(150%);border-top:1px solid var(--line);padding:6px 4px calc(6px + env(safe-area-inset-bottom,0px));box-shadow:0 -4px 24px rgba(80,55,30,.06)}
+[data-theme="dark"] .bottom-nav{box-shadow:0 -4px 24px rgba(0,0,0,.35)}
 .bottom-nav a{flex:1;display:flex;flex-direction:column;align-items:center;gap:3px;font-size:10.5px;color:var(--muted);padding:6px 0;font-weight:500;transition:color .2s}
-.bottom-nav a span{font-size:20px;line-height:1}
+.bottom-nav a svg{font-size:20px;line-height:1}
 .bottom-nav a.on{color:var(--accent)}
 .bottom-nav a.green{color:var(--green-d)}
-.wa-fab{position:fixed;right:22px;bottom:calc(22px + env(safe-area-inset-bottom,0px));z-index:35;width:58px;height:58px;border-radius:50%;background:var(--green);color:#fff;display:grid;place-items:center;font-size:26px;box-shadow:0 12px 32px -8px rgba(26,156,82,.5);transition:.3s var(--ease);animation:pulse 2.6s infinite}
+[data-theme="dark"] .bottom-nav a.green{color:var(--green)}
+.wa-fab{position:fixed;right:22px;bottom:calc(22px + env(safe-area-inset-bottom,0px));z-index:35;width:58px;height:58px;border-radius:50%;background:var(--green);color:#fff;display:grid;place-items:center;font-size:26px;box-shadow:0 12px 32px -8px color-mix(in srgb,var(--green) 55%,transparent);transition:.3s var(--ease);animation:pulse 2.6s infinite}
 .wa-fab:hover{transform:scale(1.06) translateY(-2px);background:var(--green-d)}
-@keyframes pulse{0%{box-shadow:0 0 0 0 rgba(26,156,82,.5),0 12px 32px -8px rgba(26,156,82,.5)}70%{box-shadow:0 0 0 22px rgba(26,156,82,0),0 12px 32px -8px rgba(26,156,82,.5)}}
+@keyframes pulse{0%{box-shadow:0 0 0 0 color-mix(in srgb,var(--green) 50%,transparent),0 12px 32px -8px color-mix(in srgb,var(--green) 55%,transparent)}70%{box-shadow:0 0 0 22px transparent,0 12px 32px -8px color-mix(in srgb,var(--green) 55%,transparent)}}
 
-/* ==== MODAL ==== */
-.modal{position:fixed;inset:0;z-index:60;background:rgba(20,16,12,.65);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);display:none;overflow-y:auto;padding:calc(24px + env(safe-area-inset-top,0px)) 18px 24px}
+/* ============ MODAL ============ */
+.modal{position:fixed;inset:0;z-index:60;background:rgba(20,16,12,.7);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);display:none;overflow-y:auto;padding:calc(24px + env(safe-area-inset-top,0px)) 18px 24px}
 .modal.on{display:block}
-.modal-dialog{max-width:1100px;margin:auto;background:var(--bg);border-radius:24px;overflow:hidden;box-shadow:0 40px 100px rgba(0,0,0,.4);animation:modalIn .5s var(--ease);position:relative}
+.modal-dialog{max-width:1100px;margin:auto;background:var(--bg);border-radius:24px;overflow:hidden;box-shadow:0 40px 100px rgba(0,0,0,.45);animation:modalIn .5s var(--ease);position:relative}
 @keyframes modalIn{from{opacity:0;transform:translateY(30px) scale(.97)}}
-.modal-close{position:absolute;top:18px;right:18px;z-index:5;width:44px;height:44px;border-radius:50%;background:rgba(255,255,255,.94);backdrop-filter:blur(8px);color:var(--ink);font-size:22px;display:grid;place-items:center;box-shadow:0 4px 14px rgba(0,0,0,.15);transition:.2s}
-.modal-close:hover{background:#fff;transform:rotate(90deg)}
+.modal-close{position:absolute;top:18px;right:18px;z-index:5;width:44px;height:44px;border-radius:50%;background:color-mix(in srgb,var(--paper) 92%,transparent);backdrop-filter:blur(8px);color:var(--ink);display:grid;place-items:center;box-shadow:0 4px 14px rgba(0,0,0,.15);transition:.25s}
+.modal-close:hover{transform:rotate(90deg);background:var(--paper)}
+.modal-close svg{font-size:20px}
 .modal-hero{position:relative;background:#000;aspect-ratio:16/9;overflow:hidden}
 .modal-view{width:100%;height:100%;position:relative}
 .modal-view .big{width:100%;height:100%;object-fit:cover;display:block}
-.modal-tabs{position:absolute;bottom:0;left:0;right:0;display:flex;gap:4px;padding:14px 18px;background:linear-gradient(to top,rgba(0,0,0,.7),transparent);overflow-x:auto}
-.modal-tabs button{padding:9px 16px;border-radius:99px;background:rgba(255,255,255,.12);backdrop-filter:blur(8px);color:rgba(255,255,255,.85);font:500 13px var(--font-body);transition:.25s;white-space:nowrap;border:1px solid rgba(255,255,255,.15)}
-.modal-tabs button.on{background:#fff;color:var(--ink);border-color:#fff}
+.modal-tabs{position:absolute;bottom:0;left:0;right:0;display:flex;gap:4px;padding:14px 18px;background:linear-gradient(to top,rgba(0,0,0,.72),transparent);overflow-x:auto}
+.modal-tabs button{padding:9px 16px;border-radius:99px;background:rgba(255,255,255,.12);backdrop-filter:blur(8px);color:rgba(255,255,255,.85);font:500 13px var(--font-body);transition:.25s;white-space:nowrap;border:1px solid rgba(255,255,255,.15);display:inline-flex;align-items:center;gap:6px}
+.modal-tabs button.on{background:#fff;color:#171310;border-color:#fff}
 .modal-tabs button:hover:not(.on){background:rgba(255,255,255,.22)}
-.nav-arrow{position:absolute;top:50%;transform:translateY(-50%);width:42px;height:42px;border-radius:50%;background:rgba(255,255,255,.9);color:var(--ink);display:grid;place-items:center;font-size:20px;z-index:3;transition:.2s;opacity:0}
+.modal-tabs svg{font-size:14px}
+.nav-arrow{position:absolute;top:50%;transform:translateY(-50%);width:44px;height:44px;border-radius:50%;background:rgba(255,255,255,.9);color:#171310;display:grid;place-items:center;font-size:20px;z-index:3;transition:.2s;opacity:0}
+.nav-arrow svg{font-size:22px}
 .modal-hero:hover .nav-arrow{opacity:1}
 .nav-arrow:hover{background:#fff;transform:translateY(-50%) scale(1.08)}
 .nav-arrow.prev{left:16px}
 .nav-arrow.next{right:16px}
-.thumbs{position:absolute;bottom:60px;left:18px;right:18px;display:flex;gap:8px;overflow-x:auto;padding-bottom:6px;scrollbar-width:thin}
+.thumbs{position:absolute;bottom:60px;left:18px;right:18px;display:flex;gap:8px;overflow-x:auto;padding-bottom:6px}
 .thumbs img{width:80px;height:56px;object-fit:cover;border-radius:8px;cursor:pointer;opacity:.55;transition:.2s;border:2px solid transparent;flex-shrink:0;box-shadow:0 2px 8px rgba(0,0,0,.3)}
 .thumbs img.on,.thumbs img:hover{opacity:1;border-color:var(--accent)}
-.modal-body{display:grid;grid-template-columns:1fr 340px;gap:0;padding:0}
+.modal-body{display:grid;grid-template-columns:1fr 340px;gap:0}
 .modal-main{padding:36px 40px 40px}
-.modal-side{padding:36px 32px 40px 0;position:relative}
+.modal-side{padding:36px 32px 40px 0}
 .side-card{background:var(--paper);border:1px solid var(--line);border-radius:16px;padding:24px;position:sticky;top:20px;box-shadow:var(--shadow-sm)}
 .modal-title-row{display:flex;justify-content:space-between;align-items:flex-start;gap:16px;margin-bottom:8px;flex-wrap:wrap}
 .modal-title-row h2{font-size:38px;letter-spacing:-.02em;line-height:1}
-.modal-title-row .badge{display:inline-block;padding:5px 12px;background:var(--accent-soft);color:var(--accent-2);border-radius:99px;font-size:11.5px;font-weight:600;text-transform:uppercase;letter-spacing:.06em;margin-bottom:10px}
+.modal-title-row .badge{display:inline-flex;align-items:center;gap:6px;padding:5px 12px;background:var(--accent-soft);color:var(--accent-2);border-radius:99px;font-size:11px;font-weight:600;text-transform:uppercase;letter-spacing:.06em;margin-bottom:10px}
 .modal-desc{color:var(--ink-2);font-size:15.5px;line-height:1.65;margin:18px 0 24px}
-.specs{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-bottom:28px}
+.specs{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-bottom:24px}
 .specs div{background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:14px 12px;text-align:center}
 .specs b{display:block;font-family:var(--font-display);font-size:22px;font-weight:500;color:var(--ink);line-height:1;letter-spacing:-.02em;margin-bottom:3px}
 .specs span{font-size:11.5px;color:var(--muted);font-weight:500}
-.pay-line{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
-.pay-line i{font-style:normal;font-size:12px;background:#e9f6ec;color:#1a5e2e;border:1px solid #c5e6cc;padding:4px 11px;border-radius:99px;font-weight:500}
+.pay-line{display:flex;flex-wrap:wrap;gap:6px}
+.pay-line i{font-style:normal;font-size:12px;background:color-mix(in srgb,var(--green) 12%,transparent);color:var(--green-d);border:1px solid color-mix(in srgb,var(--green) 30%,transparent);padding:4px 11px;border-radius:99px;font-weight:500;display:inline-flex;align-items:center;gap:4px}
+[data-theme="dark"] .pay-line i{color:var(--green);background:color-mix(in srgb,var(--green) 12%,transparent)}
+.pay-line svg{font-size:12px}
 .side-price{font-family:var(--font-display);font-size:34px;font-weight:500;color:var(--ink);letter-spacing:-.025em;line-height:1;margin-bottom:6px}
 .side-price small{font-family:var(--font-body);font-size:12.5px;color:var(--muted);font-weight:500;display:block;margin-top:6px;letter-spacing:0}
-.side-actions{display:flex;gap:8px;margin-top:14px}
-.side-actions button{flex:1;padding:10px;border-radius:10px;background:var(--line-2);border:1px solid var(--line);font-size:13px;font-weight:500;color:var(--ink-2);display:flex;align-items:center;justify-content:center;gap:6px;transition:.2s}
-.side-actions button:hover{background:var(--accent-soft);border-color:var(--accent);color:var(--accent-2)}
-.side-actions button.on{background:var(--accent-soft);border-color:var(--accent);color:var(--red)}
+.side-cta{display:flex;flex-direction:column;gap:8px;margin-top:20px}
 .divider{height:1px;background:var(--line);margin:20px 0}
-.calc h4{font-family:var(--font-body);font-size:13px;font-weight:600;text-transform:uppercase;letter-spacing:.1em;color:var(--ink);margin-bottom:16px}
-.calc-row{display:flex;justify-content:space-between;align-items:center;margin-bottom:6px;font-size:13px;color:var(--ink-2);font-weight:500}
-.calc-row b{color:var(--accent);font-weight:600}
-.calc input[type=range]{width:100%;-webkit-appearance:none;height:4px;background:var(--line);border-radius:2px;outline:0;margin:8px 0 18px;cursor:pointer}
-.calc input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;width:16px;height:16px;border-radius:50%;background:var(--accent);border:2px solid #fff;box-shadow:0 2px 6px rgba(0,0,0,.2);cursor:grab}
-.calc input[type=range]::-moz-range-thumb{width:16px;height:16px;border-radius:50%;background:var(--accent);border:2px solid #fff;box-shadow:0 2px 6px rgba(0,0,0,.2);cursor:grab;border:none}
-.calc-result{background:var(--accent-soft);border:1px solid #ecd3a1;border-radius:12px;padding:14px 16px;text-align:center;margin-top:4px}
-.calc-result small{font-size:11.5px;color:var(--accent-2);text-transform:uppercase;letter-spacing:.08em;font-weight:600;display:block;margin-bottom:2px}
-.calc-result b{font-family:var(--font-display);font-size:24px;font-weight:500;color:var(--accent-2);letter-spacing:-.02em}
 
-/* ==== PANO ==== */
+/* ============ PANO ============ */
 .pano-wrap{position:absolute;inset:0}
 .pano{width:100%;height:100%;background-repeat:repeat-x;background-size:auto 100%;cursor:grab;touch-action:pan-y;position:relative}
 .pano:active{cursor:grabbing}
-.pano-hint{position:absolute;bottom:100px;left:50%;transform:translateX(-50%);background:rgba(0,0,0,.7);backdrop-filter:blur(8px);color:#fff;padding:8px 16px;border-radius:99px;font-size:12.5px;font-weight:500;pointer-events:none;transition:opacity .4s}
+.pano-hint{position:absolute;bottom:100px;left:50%;transform:translateX(-50%);background:rgba(0,0,0,.7);backdrop-filter:blur(8px);color:#fff;padding:8px 16px;border-radius:99px;font-size:12.5px;font-weight:500;pointer-events:none;transition:opacity .4s;display:inline-flex;align-items:center;gap:6px}
 .pano-rooms{position:absolute;bottom:64px;left:18px;right:18px;display:flex;gap:6px;overflow-x:auto;padding-bottom:4px}
 .pano-rooms button{padding:8px 16px;border-radius:99px;background:rgba(255,255,255,.14);backdrop-filter:blur(8px);color:rgba(255,255,255,.9);font:500 12.5px var(--font-body);border:1px solid rgba(255,255,255,.2);white-space:nowrap;transition:.2s}
-.pano-rooms button.on{background:#fff;color:var(--ink);border-color:#fff}
+.pano-rooms button.on{background:#fff;color:#171310;border-color:#fff}
 .tour-frame{width:100%;height:100%;border:0}
 .plan-view{width:100%;height:100%;object-fit:contain;background:var(--paper);padding:20px}
 
-/* ==== REVEAL ==== */
+/* ============ REVEAL ============ */
 .rv{opacity:0;transform:translateY(30px);transition:opacity .8s var(--ease),transform .8s var(--ease)}
 .rv.on{opacity:1;transform:none}
 
-/* ==== RESPONSIVE ==== */
+/* ============ RESPONSIVE ============ */
 @media(max-width:960px){
   .hero-grid{grid-template-columns:1fr;gap:48px}
-  .hero-visual{min-height:400px;max-width:440px;margin:0 auto}
+  .hero-visual{min-height:400px;max-width:440px;margin:0 auto;width:100%}
   .loc-grid{grid-template-columns:1fr;gap:40px}
   .modal-body{grid-template-columns:1fr}
   .modal-main{padding:28px 24px}
@@ -317,11 +327,9 @@ footer{background:var(--paper);border-top:1px solid var(--line);padding:64px 0 3
   .hero-trust b{font-size:22px}
   .hero-cta .btn{flex:1;min-width:140px;padding:13px 18px}
   section.collection{padding:70px 0 60px}
-  .why,.testi,.location,.faq,.contact{padding:70px 0}
+  .tramites,.faq,.contact{padding:70px 0}
+  .location{padding:70px 0}
   .promo-card{padding:36px 28px}
-  .filters{padding:8px;gap:6px}
-  .filter-search{min-width:100%}
-  .filters select{flex:1;font-size:13px;padding:9px 28px 9px 10px}
   .grid{grid-template-columns:1fr;gap:18px}
   .specs{grid-template-columns:repeat(2,1fr)}
   .modal{padding:0}
@@ -337,6 +345,7 @@ footer{background:var(--paper);border-top:1px solid var(--line);padding:64px 0 3
   .wa-fab{display:none}
   body{padding-bottom:72px}
   .nav-arrow{opacity:1;width:36px;height:36px}
+  .brand-text small{font-size:9.5px}
 }
 @media(prefers-reduced-motion:reduce){
   *,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;scroll-behavior:auto!important}
@@ -347,15 +356,55 @@ footer{background:var(--paper);border-top:1px solid var(--line);padding:64px 0 3
 <a class="skip" href="#main">Saltar al contenido</a>
 <div class="progress" id="progress"></div>
 
+<!-- ============ SVG SPRITE ============ -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-home" viewBox="0 0 24 24"><path d="M3 9.5 12 3l9 6.5V20a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><path d="M9 22V12h6v10"/></symbol>
+  <symbol id="i-bed" viewBox="0 0 24 24"><path d="M2 4v16"/><path d="M2 8h18a2 2 0 0 1 2 2v10"/><path d="M2 17h20"/><path d="M6 8v9"/></symbol>
+  <symbol id="i-bath" viewBox="0 0 24 24"><path d="M4 12V5a2 2 0 0 1 4 0v1"/><path d="M4 12h17v3a4 4 0 0 1-4 4H8a4 4 0 0 1-4-4z"/><path d="M6 19l-1 3"/><path d="M18 19l1 3"/></symbol>
+  <symbol id="i-ruler" viewBox="0 0 24 24"><path d="M3 8V5a2 2 0 0 1 2-2h3"/><path d="M16 3h3a2 2 0 0 1 2 2v3"/><path d="M21 16v3a2 2 0 0 1-2 2h-3"/><path d="M8 21H5a2 2 0 0 1-2-2v-3"/></symbol>
+  <symbol id="i-car" viewBox="0 0 24 24"><path d="M5 17H3v-4l2-5h14l2 5v4h-2"/><circle cx="7" cy="17" r="2"/><circle cx="17" cy="17" r="2"/><path d="M9 17h6"/></symbol>
+  <symbol id="i-pin" viewBox="0 0 24 24"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0z"/><circle cx="12" cy="10" r="3"/></symbol>
+  <symbol id="i-share" viewBox="0 0 24 24"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><line x1="8.59" y1="13.51" x2="15.42" y2="17.49"/><line x1="15.41" y1="6.51" x2="8.59" y2="10.49"/></symbol>
+  <symbol id="i-chev-l" viewBox="0 0 24 24"><polyline points="15 18 9 12 15 6"/></symbol>
+  <symbol id="i-chev-r" viewBox="0 0 24 24"><polyline points="9 18 15 12 9 6"/></symbol>
+  <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/></symbol>
+  <symbol id="i-moon" viewBox="0 0 24 24"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></symbol>
+  <symbol id="i-x" viewBox="0 0 24 24"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></symbol>
+  <symbol id="i-arrow-r" viewBox="0 0 24 24"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></symbol>
+  <symbol id="i-arrow-d" viewBox="0 0 24 24"><line x1="12" y1="5" x2="12" y2="19"/><polyline points="19 12 12 19 5 12"/></symbol>
+  <symbol id="i-doc" viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/></symbol>
+  <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><polyline points="9 12 11 14 15 10"/></symbol>
+  <symbol id="i-users" viewBox="0 0 24 24"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></symbol>
+  <symbol id="i-card" viewBox="0 0 24 24"><rect x="2" y="5" width="20" height="14" rx="2"/><line x1="2" y1="10" x2="22" y2="10"/></symbol>
+  <symbol id="i-camera" viewBox="0 0 24 24"><path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"/><circle cx="12" cy="13" r="4"/></symbol>
+  <symbol id="i-compass" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><polygon points="16.24 7.76 14.12 14.12 7.76 16.24 9.88 9.88 16.24 7.76"/></symbol>
+  <symbol id="i-rotate" viewBox="0 0 24 24"><path d="M3 12a9 9 0 0 1 9-9 9.75 9.75 0 0 1 6.74 2.74L21 8"/><path d="M21 3v5h-5"/><path d="M21 12a9 9 0 0 1-9 9 9.75 9.75 0 0 1-6.74-2.74L3 16"/><path d="M3 21v-5h5"/></symbol>
+  <symbol id="i-sparkle" viewBox="0 0 24 24"><path d="m12 3 1.9 5.6L19.5 10.5l-5.6 1.9L12 18l-1.9-5.6L4.5 10.5l5.6-1.9z"/></symbol>
+  <symbol id="i-wa" viewBox="0 0 24 24"><path d="M17.5 14.4c-.3-.1-1.7-.8-2-.9-.3-.1-.5-.2-.7.1-.2.3-.8 1-.9 1.2-.2.2-.3.2-.6.1-.3-.1-1.3-.5-2.4-1.5-.9-.8-1.5-1.8-1.7-2.1-.2-.3 0-.5.1-.6.1-.1.3-.3.4-.5.1-.2.2-.3.3-.5.1-.2 0-.4 0-.5-.1-.1-.7-1.6-.9-2.2-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.2 5.1 4.5.7.3 1.3.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.8-.7 2-1.4.2-.7.2-1.3.2-1.4-.1-.1-.3-.2-.6-.3M12 2C6.5 2 2 6.5 2 12c0 1.8.5 3.5 1.3 4.9L2 22l5.3-1.4c1.4.8 3 1.2 4.7 1.2 5.5 0 10-4.5 10-10S17.5 2 12 2m0 18.2c-1.5 0-3-.4-4.2-1.2l-.3-.2-3.1.8.8-3-.2-.3C4.2 15 3.8 13.5 3.8 12c0-4.5 3.7-8.2 8.2-8.2s8.2 3.7 8.2 8.2-3.7 8.2-8.2 8.2"/></symbol>
+</svg>
+
+<!-- ============ NAV ============ -->
 <nav id="nav">
-  <a class="brand" href="#top"><span class="brand-mark">⌂</span><span class="brand-text">Casas <b>Familia</b></span></a>
+  <a class="brand" href="#top" aria-label="Inicio">
+    <span class="brand-mark"><svg class="i"><use href="#i-home"/></svg></span>
+    <span class="brand-text">Huimanguillo<small>Casas en venta</small></span>
+  </a>
   <div class="nav-links">
     <a href="#casas">Propiedades</a>
-    <a href="#porque">Por qué elegirnos</a>
+    <a href="#tramites">Trámites</a>
     <a href="#ubicacion">Ubicación</a>
-    <a href="#anunciate">Promociona</a>
+    <a href="#faq">Preguntas</a>
   </div>
-  <a class="btn btn-wa btn-sm" id="nav-wa" href="#" target="_blank" rel="noopener">WhatsApp</a>
+  <div class="nav-actions">
+    <button class="theme-toggle" id="theme-toggle" aria-label="Cambiar tema">
+      <svg class="i icon-sun"><use href="#i-sun"/></svg>
+      <svg class="i icon-moon"><use href="#i-moon"/></svg>
+    </button>
+    <a class="btn btn-wa btn-sm" id="nav-wa" href="#" target="_blank" rel="noopener">
+      <svg class="i fill"><use href="#i-wa"/></svg> WhatsApp
+    </a>
+  </div>
 </nav>
 
 <main id="main">
@@ -367,8 +416,10 @@ footer{background:var(--paper);border-top:1px solid var(--line);padding:64px 0 3
         <h1>Un hogar con <em>historia</em>,<br>listo para ti.</h1>
         <p class="lede">Cuatro casas familiares cuidadas con detalle. Recórrelas en 360°, revisa sus planos y escríbenos directo — sin intermediarios ni comisiones ocultas.</p>
         <div class="hero-cta">
-          <a class="btn btn-primary" href="#casas">Explorar propiedades</a>
-          <a class="btn btn-ghost" id="hero-wa" href="#" target="_blank" rel="noopener">Hablar con el dueño</a>
+          <a class="btn btn-primary" href="#casas">Explorar propiedades <svg class="i"><use href="#i-arrow-d"/></svg></a>
+          <a class="btn btn-ghost" id="hero-wa" href="#" target="_blank" rel="noopener">
+            <svg class="i fill"><use href="#i-wa"/></svg> Hablar con el dueño
+          </a>
         </div>
         <div class="hero-trust">
           <div><b data-count="4">0</b><span>Casas disponibles</span></div>
@@ -391,10 +442,10 @@ footer{background:var(--paper);border-top:1px solid var(--line);padding:64px 0 3
   <div class="trust">
     <div class="wrap trust-inner">
       <span>Formas de pago</span>
-      <i>Crédito FOVISSSTE</i>
-      <i>Crédito bancario</i>
-      <i>Recursos propios</i>
-      <i class="no">Infonavit (no disponible)</i>
+      <i><svg class="i"><use href="#i-check"/></svg>FOVISSSTE</i>
+      <i><svg class="i"><use href="#i-check"/></svg>Crédito bancario</i>
+      <i><svg class="i"><use href="#i-check"/></svg>Recursos propios</i>
+      <i class="no"><svg class="i"><use href="#i-x"/></svg>Infonavit (no disponible)</i>
     </div>
   </div>
 
@@ -406,69 +457,40 @@ footer{background:var(--paper);border-top:1px solid var(--line);padding:64px 0 3
           <span class="eyebrow">Colección</span>
           <h2>Elige tu próxima casa</h2>
         </div>
-        <p class="section-sub">Filtra por recámaras, tamaño o precio. Toca una tarjeta para ver fotos, interior, planos y recorrido 360°.</p>
+        <p class="section-sub">Toca una tarjeta para ver fotos, interior, planos y recorrido 360°.</p>
       </header>
-      <div class="filters" id="filters">
-        <div class="filter-search">
-          <span aria-hidden="true">🔍</span>
-          <input type="search" id="q" placeholder="Buscar por nombre o descripción…" aria-label="Buscar">
-        </div>
-        <select id="f-beds" aria-label="Recámaras">
-          <option value="">Recámaras: cualquiera</option>
-          <option value="2">2 o más</option>
-          <option value="3">3 o más</option>
-          <option value="4">4 o más</option>
-        </select>
-        <select id="f-price" aria-label="Precio">
-          <option value="">Precio: cualquiera</option>
-          <option value="1000000">Hasta $1M</option>
-          <option value="2000000">$1M – $2M</option>
-          <option value="3000000">$2M – $3M</option>
-          <option value="99999999">$3M+</option>
-        </select>
-        <select id="f-sort" aria-label="Ordenar">
-          <option value="featured">Destacadas</option>
-          <option value="price-asc">Precio: menor a mayor</option>
-          <option value="price-desc">Precio: mayor a menor</option>
-          <option value="area-desc">Más grandes</option>
-        </select>
-        <button class="btn btn-ghost btn-sm" id="f-clear">Limpiar</button>
-      </div>
       <div class="grid" id="grid"></div>
-      <div class="empty" id="empty" hidden>
-        <p>No encontramos casas con esos filtros.</p>
-        <button class="btn btn-ghost btn-sm" onclick="document.getElementById('f-clear').click()">Limpiar filtros</button>
-      </div>
     </div>
   </section>
 
-  <!-- WHY -->
-  <section class="why" id="porque">
+  <!-- TRÁMITES -->
+  <section class="tramites" id="tramites">
     <div class="wrap">
       <header class="section-head center rv">
-        <span class="eyebrow">Nuestra promesa</span>
-        <h2>Comprar directo, sin sorpresas.</h2>
+        <span class="eyebrow">Acompañamiento</span>
+        <h2>Te ayudamos con todos los trámites.</h2>
       </header>
-      <div class="why-grid">
-        <div class="why-card rv"><div class="why-icon">🤝</div><h3>Trato directo</h3><p>Sin intermediarios ni comisiones. Hablas con la familia que construyó y cuidó cada casa.</p></div>
-        <div class="why-card rv"><div class="why-icon">📐</div><h3>Planos y metraje</h3><p>Cada propiedad incluye planos, metraje y detalles de distribución verificados.</p></div>
-        <div class="why-card rv"><div class="why-icon">🎥</div><h3>Recorrido 360°</h3><p>Visita cada espacio desde tu celular antes de agendar una cita presencial.</p></div>
-        <div class="why-card rv"><div class="why-icon">💳</div><h3>Pagos claros</h3><p>FOVISSSTE, crédito bancario o recursos propios. Te acompañamos en el proceso.</p></div>
-      </div>
-    </div>
-  </section>
-
-  <!-- TESTIMONIALS -->
-  <section class="testi">
-    <div class="wrap">
-      <header class="section-head center rv">
-        <span class="eyebrow">Testimonios</span>
-        <h2>Familias que ya encontraron su hogar</h2>
-      </header>
-      <div class="testi-grid">
-        <figure class="testi-card rv"><blockquote>"El recorrido 360° nos ahorró tres visitas. Llegamos convencidos y cerramos en una sola cita."</blockquote><figcaption><span class="avatar">MR</span><div><b>Mariana R.</b><small>Compró en 2024</small></div></figcaption></figure>
-        <figure class="testi-card rv"><blockquote>"Trato honesto y directo. Nos mostraron planos, metraje e historial de la casa."</blockquote><figcaption><span class="avatar">JL</span><div><b>Jorge L.</b><small>Compró en 2024</small></div></figcaption></figure>
-        <figure class="testi-card rv"><blockquote>"Lo que más valoro: sin comisiones raras. Todo claro desde el primer mensaje."</blockquote><figcaption><span class="avatar">CP</span><div><b>Carla P.</b><small>Compró en 2025</small></div></figcaption></figure>
+      <div class="tram-grid">
+        <div class="tram-card rv">
+          <div class="tram-icon"><svg class="i"><use href="#i-card"/></svg></div>
+          <h3>Asesoría de crédito</h3>
+          <p>Revisamos tu caso y te orientamos sobre FOVISSSTE, crédito bancario o pago de contado.</p>
+        </div>
+        <div class="tram-card rv">
+          <div class="tram-icon"><svg class="i"><use href="#i-doc"/></svg></div>
+          <h3>Documentación en regla</h3>
+          <p>Escrituras, predial, avalúo y antecedentes revisados y listos para la venta.</p>
+        </div>
+        <div class="tram-card rv">
+          <div class="tram-icon"><svg class="i"><use href="#i-shield"/></svg></div>
+          <h3>Trámites notariales</h3>
+          <p>Coordinamos la notaría, el avalúo y damos seguimiento hasta la firma de escrituras.</p>
+        </div>
+        <div class="tram-card rv">
+          <div class="tram-icon"><svg class="i"><use href="#i-users"/></svg></div>
+          <h3>Acompañamiento</h3>
+          <p>Un solo punto de contacto desde la primera visita hasta la entrega de llaves.</p>
+        </div>
       </div>
     </div>
   </section>
@@ -479,16 +501,27 @@ footer{background:var(--paper);border-top:1px solid var(--line);padding:64px 0 3
       <div class="loc-text rv">
         <span class="eyebrow">Ubicación</span>
         <h2>En el corazón de Huimanguillo.</h2>
-        <p>Cada propiedad tiene su ubicación exacta en Google Maps. Entra a la casa que te interese y toca "Ver ubicación" para abrir la ruta.</p>
+        <p>Cada propiedad se ubica en una zona residencial tranquila, a minutos del centro y cerca de escuelas, comercios y servicios.</p>
+        <div class="loc-coords">
+          <svg class="i"><use href="#i-pin"/></svg>
+          17°49'38.6"N 93°23'03.0"W
+        </div>
         <ul class="loc-list">
-          <li>✓ A minutos del centro</li>
-          <li>✓ Cerca de escuelas y comercios</li>
-          <li>✓ Zona residencial tranquila</li>
+          <li><svg class="i"><use href="#i-check"/></svg>A minutos del centro</li>
+          <li><svg class="i"><use href="#i-check"/></svg>Cerca de escuelas y comercios</li>
+          <li><svg class="i"><use href="#i-check"/></svg>Zona residencial tranquila</li>
         </ul>
-        <a class="btn btn-primary" id="map-all" href="#" target="_blank" rel="noopener">Abrir en Google Maps</a>
+        <a class="btn btn-primary" id="map-all" href="#" target="_blank" rel="noopener">
+          <svg class="i"><use href="#i-pin"/></svg> Abrir en Google Maps
+        </a>
       </div>
-      <div class="loc-map rv">
-        <div class="map-art"><div class="pin"></div><div class="map-label">Huimanguillo, Tabasco</div></div>
+      <div class="map-wrap rv">
+        <iframe
+          src="https://www.openstreetmap.org/export/embed.html?bbox=-93.3922,17.8194,-93.3762,17.8354&layer=mapnik&marker=17.8274,-93.3842"
+          loading="lazy"
+          title="Ubicación aproximada en el mapa"
+          referrerpolicy="no-referrer"></iframe>
+        <span class="map-attr">© <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a></span>
       </div>
     </div>
   </section>
@@ -496,7 +529,10 @@ footer{background:var(--paper);border-top:1px solid var(--line);padding:64px 0 3
   <!-- FAQ -->
   <section class="faq" id="faq">
     <div class="wrap">
-      <header class="section-head center rv"><span class="eyebrow">Preguntas frecuentes</span><h2>Todo lo que necesitas saber</h2></header>
+      <header class="section-head center rv">
+        <span class="eyebrow">Preguntas frecuentes</span>
+        <h2>Todo lo que necesitas saber</h2>
+      </header>
       <div class="faq-list rv">
         <details><summary>¿Puedo comprar con crédito Infonavit?</summary><p>Por el momento no trabajamos con Infonavit. Sí aceptamos crédito FOVISSSTE, crédito bancario y recursos propios.</p></details>
         <details><summary>¿Las casas están escrituradas?</summary><p>Sí. Todas las propiedades cuentan con escrituras y documentación en regla. Compartimos detalles al agendar visita.</p></details>
@@ -513,9 +549,11 @@ footer{background:var(--paper);border-top:1px solid var(--line);padding:64px 0 3
       <div>
         <span class="eyebrow">Promociona</span>
         <h2>¿Quieres promocionar tu casa o tu negocio?</h2>
-        <p>Escríbeme y te ayudo a crear una página como esta: moderna, con recorrido 360°, formulario de contacto y diseño profesional.</p>
+        <p>Escríbenos y te ayudamos a crear una página como esta: moderna, con recorrido 360°, formulario de contacto y diseño profesional.</p>
       </div>
-      <a class="btn btn-wa" id="promo-wa" href="#" target="_blank" rel="noopener">Escríbeme por WhatsApp</a>
+      <a class="btn btn-wa" id="promo-wa" href="#" target="_blank" rel="noopener">
+        <svg class="i fill"><use href="#i-wa"/></svg> Escríbenos por WhatsApp
+      </a>
     </div>
   </section>
 
@@ -523,10 +561,12 @@ footer{background:var(--paper);border-top:1px solid var(--line);padding:64px 0 3
   <section class="contact" id="contacto">
     <div class="wrap">
       <div class="rv">
-        <span class="eyebrow">Contacto</span>
+        <span class="eyebrow" style="justify-content:center">Contacto</span>
         <h2>Agenda tu visita hoy.</h2>
         <p class="lede" style="margin:0 auto 28px">Escríbenos por WhatsApp y coordinamos una visita o videollamada en menos de 24 horas.</p>
-        <a class="btn btn-wa btn-lg" id="contact-wa" href="#" target="_blank" rel="noopener">Escribir por WhatsApp</a>
+        <a class="btn btn-wa btn-lg" id="contact-wa" href="#" target="_blank" rel="noopener">
+          <svg class="i fill"><use href="#i-wa"/></svg> Escribir por WhatsApp
+        </a>
       </div>
     </div>
   </section>
@@ -537,15 +577,18 @@ footer{background:var(--paper);border-top:1px solid var(--line);padding:64px 0 3
   <div class="wrap">
     <div class="footer-grid">
       <div>
-        <div class="brand"><span class="brand-mark">⌂</span><span class="brand-text">Casas <b>Familia</b></span></div>
+        <div class="brand">
+          <span class="brand-mark"><svg class="i"><use href="#i-home"/></svg></span>
+          <span class="brand-text">Huimanguillo<small>Casas en venta</small></span>
+        </div>
         <p class="footer-desc">Venta directa de propiedades familiares en Huimanguillo, Tabasco. Trato honesto, sin intermediarios.</p>
       </div>
-      <div><h4>Explorar</h4><a href="#casas">Propiedades</a><a href="#porque">Por qué elegirnos</a><a href="#ubicacion">Ubicación</a><a href="#faq">Preguntas frecuentes</a></div>
+      <div><h4>Explorar</h4><a href="#casas">Propiedades</a><a href="#tramites">Trámites</a><a href="#ubicacion">Ubicación</a><a href="#faq">Preguntas frecuentes</a></div>
       <div><h4>Contacto</h4><a id="foot-wa" href="#" target="_blank" rel="noopener">WhatsApp directo</a><a href="#anunciate">Promociona tu negocio</a><a href="#contacto">Agendar visita</a></div>
-      <div><h4>Legal</h4><a href="#">Aviso de privacidad</a><a href="#">Términos</a></div>
+      <div><h4>Legal</h4><a href="#">Aviso de privacidad</a><a href="#">Términos y condiciones</a></div>
     </div>
     <div class="footer-bottom">
-      <span>© <span id="year"></span> Casas Familia · Venta directa de propietarios.</span>
+      <span>© <span id="year"></span> · Casas en venta · Huimanguillo, Tabasco.</span>
       <span>Desarrollado por <b>Ing. Verne Torruco Fuentes</b></span>
     </div>
   </div>
@@ -553,15 +596,17 @@ footer{background:var(--paper);border-top:1px solid var(--line);padding:64px 0 3
 
 <!-- BOTTOM NAV -->
 <div class="bottom-nav" id="bottom-nav">
-  <a href="#top" data-s="top"><span>🏠</span>Inicio</a>
-  <a href="#casas" data-s="casas"><span>🏡</span>Casas</a>
-  <a href="#ubicacion" data-s="ubicacion"><span>📍</span>Ubicación</a>
-  <a href="#anunciate" data-s="anunciate"><span>📣</span>Promociona</a>
-  <a class="green" id="bn-wa" href="#" target="_blank" rel="noopener"><span>💬</span>WhatsApp</a>
+  <a href="#top" data-s="top"><svg class="i"><use href="#i-home"/></svg>Inicio</a>
+  <a href="#casas" data-s="casas"><svg class="i"><use href="#i-compass"/></svg>Casas</a>
+  <a href="#ubicacion" data-s="ubicacion"><svg class="i"><use href="#i-pin"/></svg>Ubicación</a>
+  <a href="#anunciate" data-s="anunciate"><svg class="i"><use href="#i-sparkle"/></svg>Promociona</a>
+  <a class="green" id="bn-wa" href="#" target="_blank" rel="noopener"><svg class="i fill"><use href="#i-wa"/></svg>WhatsApp</a>
 </div>
 
 <!-- WHATSAPP FAB -->
-<a class="wa-fab" id="fab-wa" href="#" target="_blank" rel="noopener" aria-label="Escribir por WhatsApp">💬</a>
+<a class="wa-fab" id="fab-wa" href="#" target="_blank" rel="noopener" aria-label="Escribir por WhatsApp">
+  <svg class="i fill" style="font-size:28px"><use href="#i-wa"/></svg>
+</a>
 
 <!-- MODAL -->
 <div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modal-title">
@@ -569,56 +614,59 @@ footer{background:var(--paper);border-top:1px solid var(--line);padding:64px 0 3
 </div>
 
 <script>
-/* ================== CONFIG ================== */
+/* ==================== CONFIG ==================== */
 const CONFIG = {
-  tel: "5219370000000",      // WhatsApp casas: 52 + número
-  telDev: "5219370000000",   // WhatsApp para promociones
+  tel: "529932140886",       // WhatsApp casas: 52 + número
+  telDev: "529932140886",    // WhatsApp para promociones
+  coords: "17.827389,-93.384167",
+  coordsText: '17°49\'38.6"N 93°23\'03.0"W',
   ciudad: "Huimanguillo, Tabasco"
 };
-const PAY = ["FOVISSSTE", "Crédito bancario", "Recursos propios"];
+const PAY = ["FOVISSSTE","Crédito bancario","Recursos propios"];
 
-/* ================== DATA ================== */
-/* Reemplaza los campos vacíos de "ext", "int", "plano" y "pano" con
-   rutas reales: "img/casa1-fachada.jpg". Déjalos vacíos para usar
-   un marcador elegante. */
+/* ==================== DATA ==================== */
+/* Reemplaza "ext", "int", "plano" y "pano" con rutas reales:
+   ej. "img/casa1-fachada.jpg". Déjalos vacíos para usar un
+   marcador elegante. */
 const HOUSES = [
-  { id:1, n:"Casa 1", hue:32, price:1450000, priceLabel:"$1,450,000",
+  { id:1, n:"Casa 1", hue:32, price:1450000,
     beds:3, baths:2, area:180, cars:2, status:"Nueva",
-    desc:"Casa amplia con patio, cocina integral y acabados de primera. Excelente iluminación natural.",
+    desc:"Casa amplia con patio, cocina integral y excelentes acabados. Iluminación natural en todos los espacios.",
     mapa:CONFIG.ciudad, tour:"", ext:[], int:[], plano:"",
     pano:{Sala:"",Cocina:"",Recámara:"",Patio:""} },
-  { id:2, n:"Casa 2", hue:18, price:980000, priceLabel:"$980,000",
+  { id:2, n:"Casa 2", hue:18, price:980000,
     beds:2, baths:1, area:120, cars:1, status:"Disponible",
-    desc:"Ideal para familia pequeña. Ubicación tranquila y cerca de servicios.",
+    desc:"Ideal para familia pequeña. Ubicación tranquila y cerca de escuelas, comercios y transporte.",
     mapa:CONFIG.ciudad, tour:"", ext:[], int:[], plano:"",
     pano:{Sala:"",Cocina:"",Recámara:""} },
-  { id:3, n:"Casa 3", hue:45, price:2100000, priceLabel:"$2,100,000",
+  { id:3, n:"Casa 3", hue:45, price:2100000,
     beds:4, baths:3, area:250, cars:2, status:"Destacada",
-    desc:"Espacios generosos, cochera techada, jardín y área de servicio independiente.",
+    desc:"Espacios generosos, cochera techada, jardín y área de servicio independiente. Perfecta para familias grandes.",
     mapa:CONFIG.ciudad, tour:"", ext:[], int:[], plano:"",
     pano:{Sala:"",Comedor:"",Recámara:"",Jardín:""} },
-  { id:4, n:"Casa 4", hue:8, price:1250000, priceLabel:"$1,250,000",
+  { id:4, n:"Casa 4", hue:8, price:1250000,
     beds:3, baths:2, area:160, cars:2, status:"Disponible",
-    desc:"Casa de un solo nivel, lista para habitar. Excelente distribución y patio trasero.",
+    desc:"Casa de un solo nivel, lista para habitar. Excelente distribución y patio trasero con jardín.",
     mapa:CONFIG.ciudad, tour:"", ext:[], int:[], plano:"",
     pano:{Sala:"",Cocina:"",Patio:""} }
 ];
 
-/* ================== HELPERS ================== */
+/* ==================== HELPERS ==================== */
 const $ = s => document.querySelector(s);
 const $$ = s => document.querySelectorAll(s);
 const wa = (t, tel = CONFIG.tel) => `https://wa.me/${tel}?text=${encodeURIComponent(t)}`;
-const fmt = n => "$" + n.toLocaleString("es-MX");
+const money = n => "$" + n.toLocaleString("es-MX");
+const icon = (id, cls="") => `<svg class="i ${cls}"><use href="#${id}"/></svg>`;
 
 function ph(label, hue = 32, w = 1200, h = 800) {
   const svg = `<svg xmlns="http://www.w3.org/2000/svg" width="${w}" height="${h}" viewBox="0 0 ${w} ${h}">
     <defs>
       <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
-        <stop offset="0" stop-color="hsl(${hue},50%,94%)"/>
-        <stop offset="1" stop-color="hsl(${hue + 20},42%,78%)"/>
+        <stop offset="0" stop-color="hsl(${hue},45%,93%)"/>
+        <stop offset="1" stop-color="hsl(${hue + 22},38%,78%)"/>
       </linearGradient>
       <pattern id="d" width="40" height="40" patternUnits="userSpaceOnUse">
-        <circle cx="20" cy="20" r="1" fill="rgba(120,70,20,.08)"/>
+        <circle cx="20" cy="20" r="1" fill="rgba(120,70,20,.09)"/>
       </pattern>
     </defs>
     <rect width="100%" height="100%" fill="url(#g)"/>
@@ -626,7 +674,7 @@ function ph(label, hue = 32, w = 1200, h = 800) {
     <g fill="none" stroke="rgba(120,70,20,.32)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
       <path d="M${w*.32} ${h*.74} V${h*.52} L${w*.5} ${h*.36} L${w*.68} ${h*.52} V${h*.74}"/>
       <path d="M${w*.43} ${h*.74} V${h*.6} H${w*.57} V${h*.74}"/>
-      <rect x="${w*.61}" y="${h*.56}" width="${w*.04}" height="${h*.04}"/>
+      <rect x="${w*.61}" y="${h*.56}" width="${w*.045}" height="${h*.045}"/>
       <path d="M${w*.25} ${h*.76} H${w*.75}"/>
     </g>
     <text x="50%" y="${h*.86}" fill="rgba(120,70,20,.5)" font-family="Georgia,serif" font-style="italic" font-size="${Math.max(18,w*.02)}" text-anchor="middle">${label}</text>
@@ -635,65 +683,60 @@ function ph(label, hue = 32, w = 1200, h = 800) {
 }
 const pick = (arr, i, label, hue) => arr && arr[i] ? arr[i] : ph(label, hue);
 
-/* ================== SETUP ================== */
+/* ==================== SETUP ==================== */
 $("#year").textContent = new Date().getFullYear();
 const msgDefault = "Hola, me interesa una de las casas en venta en Huimanguillo.";
 ["nav-wa","hero-wa","bn-wa","fab-wa","contact-wa","foot-wa"].forEach(id => {
   const el = document.getElementById(id); if (el) el.href = wa(msgDefault);
 });
-$("#promo-wa").href = wa("Hola Ing. Verne, quiero promocionar mi casa o negocio.", CONFIG.telDev);
-$("#map-all").href = "https://www.google.com/maps/search/" + encodeURIComponent(CONFIG.ciudad);
-$("#hero-img-1").style.backgroundImage = `url("${ph("Casa familiar", 32, 900, 1100)}")`;
-$("#hero-img-2").style.backgroundImage = `url("${ph("Interior", 45, 800, 800)}")`;
+$("#promo-wa").href = wa("Hola, quiero promocionar mi casa o negocio.", CONFIG.telDev);
+const mapsUrl = `https://www.google.com/maps/search/?api=1&query=${CONFIG.coords}`;
+$("#map-all").href = mapsUrl;
 
-/* ================== STATE ================== */
-const state = {
-  favorites: JSON.parse(localStorage.getItem("favs") || "[]"),
-  filters: { q:"", beds:"", price:"", sort:"featured" },
-  current: null,
-  tab: "ext",
-  galleryIdx: 0,
-  panoRoom: null, panoX: 0, panoDrag: false, panoAuto: true, panoRAF: null
-};
+function setHeroImages() {
+  $("#hero-img-1").style.backgroundImage = `url("${ph("Casa familiar", 32, 900, 1100)}")`;
+  $("#hero-img-2").style.backgroundImage = `url("${ph("Interior", 45, 800, 800)}")`;
+}
+setHeroImages();
 
-/* ================== RENDER GRID ================== */
+/* ==================== THEME ==================== */
+const themeBtn = $("#theme-toggle");
+themeBtn.addEventListener("click", () => {
+  const cur = document.documentElement.dataset.theme;
+  const next = cur === "dark" ? "light" : "dark";
+  document.documentElement.dataset.theme = next;
+  localStorage.setItem("theme", next);
+});
+
+/* ==================== GRID ==================== */
 function renderGrid() {
-  const { q, beds, price, sort } = state.filters;
-  let list = HOUSES.filter(c => {
-    if (q && !(c.n.toLowerCase().includes(q.toLowerCase()) || c.desc.toLowerCase().includes(q.toLowerCase()))) return false;
-    if (beds && c.beds < +beds) return false;
-    if (price && c.price > +price) return false;
-    return true;
-  });
-  if (sort === "price-asc") list.sort((a,b) => a.price - b.price);
-  else if (sort === "price-desc") list.sort((a,b) => b.price - a.price);
-  else if (sort === "area-desc") list.sort((a,b) => b.area - a.area);
-
-  const grid = $("#grid"), empty = $("#empty");
-  if (!list.length) { grid.innerHTML = ""; empty.hidden = false; return; }
-  empty.hidden = true;
-
-  grid.innerHTML = list.map(c => {
-    const fav = state.favorites.includes(c.id);
-    return `<article class="card" data-id="${c.id}" tabindex="0" role="button" aria-label="Ver ${c.n}">
+  const grid = $("#grid");
+  grid.innerHTML = HOUSES.map(c => `
+    <article class="card" data-id="${c.id}" tabindex="0" role="button" aria-label="Ver ${c.n}">
       <div class="card-media">
-        <img src="${pick(c.ext,0,c.n,c.hue)}" alt="${c.n}" loading="lazy">
-        <span class="card-badge ${c.status === 'Nueva' ? 'new' : ''}">${c.status}</span>
-        <button class="card-fav ${fav ? 'on' : ''}" data-fav="${c.id}" aria-label="Guardar ${c.n}"></button>
+        <img src="${pick(c.ext,0,c.n,c.hue)}" alt="${c.n}" loading="lazy" data-ph="1">
+        ${c.status === "Nueva" ? `<span class="card-badge new">${icon('i-sparkle')}${c.status}</span>`
+          : c.status === "Destacada" ? `<span class="card-badge">${icon('i-sparkle')}${c.status}</span>` : ""}
       </div>
       <div class="card-body">
-        <div class="card-top"><h3>${c.n}</h3><span class="card-price">${c.priceLabel}</span></div>
+        <div class="card-top"><h3>${c.n}</h3><span class="card-price">${money(c.price)}</span></div>
         <p class="card-desc">${c.desc}</p>
-        <div class="card-specs"><span>🛏 ${c.beds}</span><span>🛁 ${c.baths}</span><span>📐 ${c.area} m²</span><span>🚗 ${c.cars}</span></div>
-        <div class="card-foot"><span>Ver detalles →</span><span class="status">${c.status}</span></div>
+        <div class="card-specs">
+          <span>${icon('i-bed')} ${c.beds}</span>
+          <span>${icon('i-bath')} ${c.baths}</span>
+          <span>${icon('i-ruler')} ${c.area} m²</span>
+          <span>${icon('i-car')} ${c.cars}</span>
+        </div>
+        <div class="card-foot">
+          <span class="cta">Ver detalles ${icon('i-arrow-r')}</span>
+        </div>
       </div>
-    </article>`;
-  }).join("");
+    </article>
+  `).join("");
 }
+renderGrid();
 
 $("#grid").addEventListener("click", e => {
-  const fav = e.target.closest("[data-fav]");
-  if (fav) { e.stopPropagation(); toggleFav(+fav.dataset.fav); return; }
   const card = e.target.closest(".card");
   if (card) openModal(+card.dataset.id);
 });
@@ -702,33 +745,16 @@ $("#grid").addEventListener("keydown", e => {
   if (card && (e.key === "Enter" || e.key === " ")) { e.preventDefault(); openModal(+card.dataset.id); }
 });
 
-function toggleFav(id) {
-  const i = state.favorites.indexOf(id);
-  if (i >= 0) state.favorites.splice(i,1); else state.favorites.push(id);
-  localStorage.setItem("favs", JSON.stringify(state.favorites));
-  renderGrid();
-}
-
-["q","f-beds","f-price","f-sort"].forEach(id => {
-  const el = document.getElementById(id);
-  el.addEventListener("input", () => {
-    if (id === "q") state.filters.q = el.value;
-    else if (id === "f-beds") state.filters.beds = el.value;
-    else if (id === "f-price") state.filters.price = el.value;
-    else if (id === "f-sort") state.filters.sort = el.value;
-    renderGrid();
-  });
-});
-$("#f-clear").onclick = () => {
-  state.filters = { q:"", beds:"", price:"", sort:"featured" };
-  $("#q").value = ""; $("#f-beds").value = ""; $("#f-price").value = ""; $("#f-sort").value = "featured";
-  renderGrid();
+/* ==================== MODAL STATE ==================== */
+const state = {
+  current:null, tab:"ext", galleryIdx:0,
+  panoRoom:null, panoX:0, panoDrag:false, panoAuto:true, panoRAF:null, panoStartX:0, panoStartVal:0
 };
 
-/* ================== MODAL ================== */
 function openModal(id) {
   state.current = HOUSES.find(c => c.id === id);
-  state.tab = "ext"; state.galleryIdx = 0; state.panoRoom = Object.keys(state.current.pano)[0];
+  state.tab = "ext"; state.galleryIdx = 0;
+  state.panoRoom = Object.keys(state.current.pano)[0];
   $("#modal").classList.add("on");
   document.body.style.overflow = "hidden";
   renderModal();
@@ -749,10 +775,13 @@ addEventListener("keydown", e => {
 function navGallery(dir) {
   const c = state.current;
   const arr = state.tab === "ext" ? c.ext : state.tab === "int" ? c.int : null;
-  if (!arr || !arr.length) return;
-  state.galleryIdx = (state.galleryIdx + dir + arr.length) % arr.length;
+  const n = arr && arr.length ? arr.length : 4;
+  state.galleryIdx = (state.galleryIdx + dir + n) % n;
   const img = $("#modal-view .big");
-  if (img) { img.src = arr[state.galleryIdx]; updateThumbs(); }
+  if (img) {
+    img.src = pick(arr, state.galleryIdx, `${c.n} · ${state.tab === "ext" ? "Exterior" : "Interior"} ${state.galleryIdx + 1}`, c.hue + state.galleryIdx * 6);
+    updateThumbs();
+  }
 }
 function updateThumbs() {
   $$(".thumbs img").forEach((t,i) => t.classList.toggle("on", i === state.galleryIdx));
@@ -760,21 +789,22 @@ function updateThumbs() {
 
 function renderModal() {
   const c = state.current;
-  const isFav = state.favorites.includes(c.id);
   $("#modal-dialog").innerHTML = `
-    <button class="modal-close" onclick="closeModal()" aria-label="Cerrar">×</button>
+    <button class="modal-close" onclick="closeModal()" aria-label="Cerrar">${icon('i-x')}</button>
     <div class="modal-hero">
       <div class="modal-view" id="modal-view">${renderTabContent(c)}</div>
       <div class="modal-tabs">
-        ${[["ext","Exterior"],["int","Interior"],["dis","Diseño y planos"],["tour","Vista 360°"]]
-          .map(([k,l]) => `<button data-tab="${k}" class="${k===state.tab?'on':''}">${l}</button>`).join("")}
+        <button data-tab="ext" class="${state.tab==='ext'?'on':''}">${icon('i-camera')}Exterior</button>
+        <button data-tab="int" class="${state.tab==='int'?'on':''}">${icon('i-home')}Interior</button>
+        <button data-tab="dis" class="${state.tab==='dis'?'on':''}">${icon('i-ruler')}Planos</button>
+        <button data-tab="tour" class="${state.tab==='tour'?'on':''}">${icon('i-rotate')}Vista 360°</button>
       </div>
     </div>
     <div class="modal-body">
       <div class="modal-main">
         <div class="modal-title-row">
           <div>
-            <span class="badge">${c.status}</span>
+            <span class="badge">${icon('i-sparkle')}${c.status}</span>
             <h2 id="modal-title">${c.n}</h2>
           </div>
         </div>
@@ -785,30 +815,23 @@ function renderModal() {
           <div><b>${c.area}</b><span>m² construcción</span></div>
           <div><b>${c.cars}</b><span>Autos</span></div>
         </div>
-        <div class="pay-line">${PAY.map(p => `<i>✓ ${p}</i>`).join("")}</div>
+        <div class="pay-line">
+          ${PAY.map(p => `<i>${icon('i-check')}${p}</i>`).join("")}
+        </div>
       </div>
       <aside class="modal-side">
         <div class="side-card">
-          <div class="side-price">${c.priceLabel}<small>MXN · Venta directa</small></div>
-          <a class="btn btn-wa btn-block" href="${wa(`Hola, me interesa la ${c.n}. ¿Podemos agendar una visita?`)}" target="_blank" rel="noopener" style="margin-top:16px">Preguntar por WhatsApp</a>
-          <a class="btn btn-ghost btn-block" href="https://www.google.com/maps/search/${encodeURIComponent(c.mapa)}" target="_blank" rel="noopener" style="margin-top:8px">📍 Ver ubicación</a>
-          <div class="side-actions">
-            <button data-act="fav" class="${isFav?'on':''}">${isFav?'♥':'♡'} Guardar</button>
-            <button data-act="share">↗ Compartir</button>
-          </div>
-          <div class="divider"></div>
-          <div class="calc" id="calc">
-            <h4>Calculadora de mensualidad</h4>
-            <div class="calc-row"><span>Enganche</span><b id="c-dp-v">20%</b></div>
-            <input type="range" id="c-dp" min="5" max="50" value="20">
-            <div class="calc-row"><span>Tasa anual</span><b id="c-rate-v">10.0%</b></div>
-            <input type="range" id="c-rate" min="6" max="18" value="10" step="0.5">
-            <div class="calc-row"><span>Plazo</span><b id="c-term-v">20 años</b></div>
-            <input type="range" id="c-term" min="5" max="30" value="20">
-            <div class="calc-result">
-              <small>Mensualidad estimada</small>
-              <b id="c-out">$0</b>
-            </div>
+          <div class="side-price">${money(c.price)}<small>MXN · Venta directa</small></div>
+          <div class="side-cta">
+            <a class="btn btn-wa btn-block" href="${wa(`Hola, me interesa la ${c.n}. ¿Podemos agendar una visita?`)}" target="_blank" rel="noopener">
+              ${icon('i-wa','fill')} Preguntar por WhatsApp
+            </a>
+            <a class="btn btn-ghost btn-block" href="${mapsUrl}" target="_blank" rel="noopener">
+              ${icon('i-pin')} Ver ubicación
+            </a>
+            <button class="btn btn-ghost btn-block" data-act="share">
+              ${icon('i-share')} Compartir
+            </button>
           </div>
         </div>
       </aside>
@@ -823,26 +846,27 @@ function renderTabContent(c) {
     const label = state.tab === "ext" ? "Exterior" : "Interior";
     const n = Math.max(arr.length, 4);
     const src = k => pick(arr, k, `${c.n} · ${label} ${k+1}`, c.hue + k*6);
-    return `<img class="big" src="${src(state.galleryIdx)}" alt="${label}">
-      <button class="nav-arrow prev" aria-label="Anterior">‹</button>
-      <button class="nav-arrow next" aria-label="Siguiente">›</button>
+    return `<img class="big" src="${src(state.galleryIdx)}" alt="${label}" data-ph="1">
+      <button class="nav-arrow prev" aria-label="Anterior">${icon('i-chev-l')}</button>
+      <button class="nav-arrow next" aria-label="Siguiente">${icon('i-chev-r')}</button>
       <div class="thumbs">
-        ${Array.from({length:n}, (_,k) => `<img src="${src(k)}" data-k="${k}" class="${k===state.galleryIdx?'on':''}" alt="">`).join("")}
+        ${Array.from({length:n}, (_,k) => `<img src="${src(k)}" data-k="${k}" class="${k===state.galleryIdx?'on':''}" alt="" data-ph="1">`).join("")}
       </div>`;
   }
   if (state.tab === "dis") {
-    return `<img class="plan-view" src="${c.plano || ph(c.n + ' · Plano', c.hue, 1600, 1000)}" alt="Plano">`;
+    return `<img class="plan-view" src="${c.plano || ph(c.n + ' · Plano', c.hue, 1600, 1000)}" alt="Plano" data-ph="1">`;
   }
   if (c.tour) return `<iframe class="tour-frame" src="${c.tour}" allowfullscreen loading="lazy" title="Tour 3D"></iframe>`;
-  return `<div class="pano-wrap"><div class="pano" id="pano"></div>
-    <div class="pano-hint" id="pano-hint">↔ Arrastra para girar · clic en un ambiente</div>
+  return `<div class="pano-wrap">
+    <div class="pano" id="pano"></div>
+    <div class="pano-hint" id="pano-hint">${icon('i-chev-l')} Arrastra para girar ${icon('i-chev-r')}</div>
     <div class="pano-rooms">
       ${Object.keys(c.pano).map((r,j) => `<button data-room="${r}" class="${j===0?'on':''}">${r}</button>`).join("")}
-    </div></div>`;
+    </div>
+  </div>`;
 }
 
 function bindModalEvents() {
-  // Tabs
   $$(".modal-tabs button").forEach(b => b.onclick = () => {
     state.tab = b.dataset.tab; state.galleryIdx = 0;
     const c = state.current;
@@ -851,52 +875,28 @@ function bindModalEvents() {
     bindModalEvents();
     if (state.tab === "tour" && !c.tour) initPano();
   });
-  // Gallery
   $$(".thumbs img").forEach(t => t.onclick = () => {
     state.galleryIdx = +t.dataset.k;
     const arr = state.tab === "ext" ? state.current.ext : state.current.int;
-    $("#modal-view .big").src = pick(arr, state.galleryIdx, "foto", 32);
+    const label = state.tab === "ext" ? "Exterior" : "Interior";
+    $("#modal-view .big").src = pick(arr, state.galleryIdx, `${state.current.n} · ${label} ${state.galleryIdx+1}`, state.current.hue + state.galleryIdx*6);
     updateThumbs();
   });
   const prev = $(".nav-arrow.prev"), next = $(".nav-arrow.next");
   if (prev) prev.onclick = () => navGallery(-1);
   if (next) next.onclick = () => navGallery(1);
-  // Side actions
-  const favBtn = document.querySelector('[data-act="fav"]');
-  if (favBtn) favBtn.onclick = () => {
-    toggleFav(state.current.id);
-    const on = state.favorites.includes(state.current.id);
-    favBtn.classList.toggle("on", on);
-    favBtn.innerHTML = (on ? "♥" : "♡") + " Guardar";
-  };
   const shareBtn = document.querySelector('[data-act="share"]');
   if (shareBtn) shareBtn.onclick = async () => {
     const c = state.current;
-    const data = { title: c.n + " · Casas Familia", text: `Mira ${c.n} en Huimanguillo — ${c.priceLabel}`, url: location.href };
+    const data = { title: c.n + " · Huimanguillo", text: `Mira ${c.n} en Huimanguillo — ${money(c.price)}`, url: location.href };
     try {
       if (navigator.share) await navigator.share(data);
-      else { await navigator.clipboard.writeText(location.href); shareBtn.textContent = "✓ Copiado"; setTimeout(() => shareBtn.textContent = "↗ Compartir", 1800); }
+      else { await navigator.clipboard.writeText(location.href); shareBtn.innerHTML = icon('i-check') + " Copiado"; setTimeout(() => shareBtn.innerHTML = icon('i-share') + " Compartir", 1800); }
     } catch {}
   };
-  // Calculator
-  const calc = $("#calc");
-  if (calc) {
-    const update = () => {
-      const dp = +$("#c-dp").value, rate = +$("#c-rate").value, term = +$("#c-term").value;
-      $("#c-dp-v").textContent = dp + "%";
-      $("#c-rate-v").textContent = rate.toFixed(1) + "%";
-      $("#c-term-v").textContent = term + " años";
-      const P = state.current.price * (1 - dp/100);
-      const r = rate / 100 / 12, n = term * 12;
-      const M = r > 0 ? P * r * Math.pow(1+r, n) / (Math.pow(1+r, n) - 1) : P / n;
-      $("#c-out").textContent = fmt(Math.round(M));
-    };
-    ["c-dp","c-rate","c-term"].forEach(id => document.getElementById(id).oninput = update);
-    update();
-  }
 }
 
-/* ================== PANORAMA ================== */
+/* ==================== PANORAMA ==================== */
 function initPano() {
   const c = state.current, p = $("#pano");
   if (!p) return;
@@ -930,12 +930,14 @@ function initPano() {
   })();
 }
 
-/* ================== SCROLL & REVEAL ================== */
-const sections = ["top","casas","ubicacion","anunciate"].map(id => document.getElementById(id)).filter(Boolean);
+/* ==================== SCROLL ==================== */
+const sections = ["top","casas","tramites","ubicacion","faq","anunciate"]
+  .map(id => document.getElementById(id)).filter(Boolean);
 addEventListener("scroll", () => {
   const y = scrollY;
   $("#nav").classList.toggle("scrolled", y > 40);
-  document.getElementById("progress").style.transform = `scaleX(${y / (document.documentElement.scrollHeight - innerHeight)})`;
+  const h = document.documentElement.scrollHeight - innerHeight;
+  document.getElementById("progress").style.transform = `scaleX(${Math.min(1, y / Math.max(1, h))})`;
   let active = "top";
   sections.forEach(s => { if (s.getBoundingClientRect().top < innerHeight * 0.4) active = s.id; });
   $$(".bottom-nav [data-s]").forEach(a => a.classList.toggle("on", a.dataset.s === active));
@@ -946,14 +948,11 @@ const io = new IntersectionObserver(entries => entries.forEach(e => {
 }), { threshold: 0.12 });
 $$(".rv").forEach((el, i) => { el.style.transitionDelay = (i % 4) * 80 + "ms"; io.observe(el); });
 
-// counter animation
+// counters
 document.querySelectorAll("[data-count]").forEach(el => {
   const n = +el.dataset.count; let v = 0;
   const t = setInterval(() => { v += Math.ceil(n/40); if (v >= n) { v = n; clearInterval(t); } el.textContent = v; }, 35);
 });
-
-/* ================== INIT ================== */
-renderGrid();
 </script>
 </body>
 </html>
