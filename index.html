@@ -114,10 +114,18 @@ svg.i.fill{fill:currentColor;stroke:none}
 .hero-trust b{font-family:var(--font-display);font-size:28px;font-weight:500;color:var(--ink);line-height:1;letter-spacing:-.02em}
 .hero-trust span{font-size:12.5px;color:var(--muted);font-weight:500}
 .hero-visual{position:relative;aspect-ratio:1/1.05;min-height:480px}
-.hero-img{position:absolute;border-radius:24px;background-size:cover;background-position:center;box-shadow:var(--shadow-lg);border:1px solid var(--line)}
-.hero-img-1{width:76%;aspect-ratio:4/5;top:0;right:0;animation:floatA 8s ease-in-out infinite}
-.hero-img-2{width:54%;aspect-ratio:1;bottom:2%;left:0;border:6px solid var(--bg);animation:floatB 8s ease-in-out infinite}
-.hero-tag{position:absolute;bottom:14%;right:-6px;background:var(--paper);padding:14px 20px;border-radius:14px;box-shadow:var(--shadow-lg);display:flex;gap:12px;align-items:center;border:1px solid var(--line);animation:floatC 8s ease-in-out infinite}
+.hero-mosaic{position:absolute;inset:0 0 28px 0;display:grid;grid-template-columns:1fr 1fr;grid-template-rows:1fr 1fr;gap:14px}
+.mosaic-tile{position:relative;display:block;overflow:hidden;border-radius:22px;border:1px solid var(--line);box-shadow:var(--shadow-lg);background:var(--line-2);animation:floatA 9s ease-in-out infinite}
+.mosaic-tile:nth-child(even){translate:0 28px;animation-name:floatB}
+.mosaic-tile:nth-child(3){animation-delay:-3s}
+.mosaic-tile:nth-child(4){animation-delay:-5s}
+.mosaic-tile img{width:100%;height:100%;object-fit:cover;transition:transform .8s var(--ease)}
+.mosaic-tile:hover img{transform:scale(1.08)}
+.mosaic-tile::after{content:"";position:absolute;inset:0;background:linear-gradient(to top,rgba(0,0,0,.62),transparent 55%);pointer-events:none}
+.tile-label{position:absolute;left:14px;bottom:12px;z-index:1;color:#fff;display:flex;flex-direction:column;line-height:1.25}
+.tile-label b{font:500 18px var(--font-display);letter-spacing:-.01em}
+.tile-label small{font-size:12px;opacity:.9}
+.hero-tag{position:absolute;bottom:14%;right:-6px;z-index:2;background:var(--paper);padding:14px 20px;border-radius:14px;box-shadow:var(--shadow-lg);display:flex;gap:12px;align-items:center;border:1px solid var(--line);animation:floatC 8s ease-in-out infinite}
 .hero-tag .dot{width:10px;height:10px;border-radius:50%;background:var(--green);box-shadow:0 0 0 4px color-mix(in srgb,var(--green) 22%,transparent)}
 .hero-tag b{font-size:13.5px;font-weight:600;display:block;line-height:1.2}
 .hero-tag small{font-size:11.5px;color:var(--muted)}
@@ -245,6 +253,7 @@ footer{background:var(--paper);border-top:1px solid var(--line);padding:64px 0 3
 @keyframes slideUp{from{opacity:0;transform:translateX(-50%) translateY(20px)}to{opacity:1;transform:translateX(-50%) translateY(0)}}
 body.cookies-open .wa-fab{opacity:0;pointer-events:none}
 
+/* MODAL */
 .modal{position:fixed;inset:0;z-index:60;background:rgba(20,16,12,.7);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);display:none;overflow-y:auto;padding:calc(24px + env(safe-area-inset-top,0px)) 18px 24px}
 .modal.on{display:block}
 .modal-dialog{max-width:1100px;margin:auto;background:var(--bg);border-radius:24px;overflow:hidden;box-shadow:0 40px 100px rgba(0,0,0,.45);animation:modalIn .5s var(--ease);position:relative}
@@ -252,24 +261,30 @@ body.cookies-open .wa-fab{opacity:0;pointer-events:none}
 .modal-close{position:absolute;top:18px;right:18px;z-index:5;width:44px;height:44px;border-radius:50%;background:color-mix(in srgb,var(--paper) 92%,transparent);backdrop-filter:blur(8px);color:var(--ink);display:grid;place-items:center;box-shadow:0 4px 14px rgba(0,0,0,.15);transition:.25s}
 .modal-close:hover{transform:rotate(90deg);background:var(--paper)}
 .modal-close svg{font-size:20px}
-.modal-hero{position:relative;background:#000;aspect-ratio:16/9;overflow:hidden}
-.modal-view{width:100%;height:100%;position:relative}
-.modal-view .big{width:100%;height:100%;object-fit:cover;display:block;cursor:zoom-in;transition:opacity .3s}
-.modal-view .big:hover{opacity:0.9}
-.modal-tabs{position:absolute;bottom:0;left:0;right:0;display:flex;gap:4px;padding:14px 18px;background:linear-gradient(to top,rgba(0,0,0,.72),transparent);overflow-x:auto;z-index:2}
-.modal-tabs button{padding:9px 16px;border-radius:99px;background:rgba(255,255,255,.12);backdrop-filter:blur(8px);color:rgba(255,255,255,.85);font:500 13px var(--font-body);transition:.25s;white-space:nowrap;border:1px solid rgba(255,255,255,.15);display:inline-flex;align-items:center;gap:6px}
+
+/* GALERÍA */
+.modal-hero{position:relative;background:#0c0a07;overflow:hidden}
+.modal-view{position:relative}
+.stage{position:relative;aspect-ratio:16/9;background:#0c0a07;overflow:hidden}
+.stage::before{content:"";position:absolute;inset:0 0 auto 0;height:92px;background:linear-gradient(rgba(0,0,0,.5),transparent);z-index:1;pointer-events:none}
+.stage .big{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block;cursor:zoom-in;transition:opacity .3s}
+.modal-tabs{position:absolute;top:16px;left:16px;right:72px;display:flex;gap:6px;overflow-x:auto;z-index:4;pointer-events:none}
+.modal-tabs button{pointer-events:auto;padding:9px 16px;border-radius:99px;background:rgba(0,0,0,.45);backdrop-filter:blur(8px);color:#fff;font:500 13px var(--font-body);transition:.25s;white-space:nowrap;border:1px solid rgba(255,255,255,.25);display:inline-flex;align-items:center;gap:6px}
 .modal-tabs button.on{background:#fff;color:#171310;border-color:#fff}
-.modal-tabs button:hover:not(.on){background:rgba(255,255,255,.22)}
+.modal-tabs button:hover:not(.on){background:rgba(0,0,0,.65)}
 .modal-tabs svg{font-size:14px}
-.nav-arrow{position:absolute;top:50%;transform:translateY(-50%);width:44px;height:44px;border-radius:50%;background:rgba(255,255,255,.9);color:#171310;display:grid;place-items:center;font-size:20px;z-index:3;transition:.2s;opacity:0;cursor:pointer}
+.nav-arrow{position:absolute;top:50%;transform:translateY(-50%);width:46px;height:46px;border-radius:50%;background:rgba(255,255,255,.92);color:#171310;display:grid;place-items:center;z-index:3;transition:.2s;cursor:pointer;box-shadow:0 6px 18px rgba(0,0,0,.28)}
 .nav-arrow svg{font-size:22px}
-.modal-hero:hover .nav-arrow{opacity:1}
 .nav-arrow:hover{background:#fff;transform:translateY(-50%) scale(1.08)}
 .nav-arrow.prev{left:16px}
 .nav-arrow.next{right:16px}
-.thumbs{position:absolute;bottom:60px;left:18px;right:18px;display:flex;gap:8px;overflow-x:auto;padding-bottom:6px;z-index:2}
-.thumbs img{width:80px;height:56px;object-fit:cover;border-radius:8px;cursor:pointer;opacity:.55;transition:.2s;border:2px solid transparent;flex-shrink:0;box-shadow:0 2px 8px rgba(0,0,0,.3)}
+.g-count{position:absolute;right:16px;bottom:14px;z-index:2;background:rgba(0,0,0,.55);backdrop-filter:blur(8px);color:#fff;font:500 12.5px var(--font-body);padding:6px 12px;border-radius:99px}
+.g-full{position:absolute;left:16px;bottom:12px;z-index:2;width:38px;height:38px;border-radius:50%;background:rgba(0,0,0,.55);backdrop-filter:blur(8px);color:#fff;display:grid;place-items:center;transition:.2s}
+.g-full:hover{background:rgba(0,0,0,.8)}
+.thumbs{display:flex;gap:10px;overflow-x:auto;padding:12px 18px 14px;background:var(--paper);border-bottom:1px solid var(--line);scrollbar-width:thin}
+.thumbs img{width:92px;height:64px;flex:none;object-fit:cover;border-radius:10px;cursor:pointer;opacity:.6;transition:.2s;border:2px solid transparent}
 .thumbs img.on,.thumbs img:hover{opacity:1;border-color:var(--accent)}
+
 .modal-body{display:grid;grid-template-columns:1fr 340px;gap:0}
 .modal-main{padding:36px 40px 40px}
 .modal-side{padding:36px 32px 40px 0}
@@ -296,16 +311,23 @@ body.cookies-open .wa-fab{opacity:0;pointer-events:none}
 .lightbox img{max-width:95vw;max-height:95vh;object-fit:contain;border-radius:8px;box-shadow:0 20px 60px rgba(0,0,0,.5)}
 .lightbox-close{position:absolute;top:20px;right:20px;width:48px;height:48px;border-radius:50%;background:rgba(255,255,255,.1);color:#fff;display:grid;place-items:center;font-size:24px;cursor:pointer;transition:.2s}
 .lightbox-close:hover{background:rgba(255,255,255,.25);transform:rotate(90deg)}
+.lb-nav{position:absolute;top:50%;transform:translateY(-50%);width:52px;height:52px;border-radius:50%;background:rgba(255,255,255,.12);color:#fff;display:grid;place-items:center;transition:.2s}
+.lb-nav:hover{background:rgba(255,255,255,.28)}
+.lb-nav svg{font-size:24px}
+.lb-nav.prev{left:20px}
+.lb-nav.next{right:20px}
+.lb-count{position:absolute;bottom:22px;left:50%;transform:translateX(-50%);color:#fff;font:500 13px var(--font-body);background:rgba(255,255,255,.14);padding:6px 14px;border-radius:99px}
 
+/* PANORAMA / PLANO / TOUR */
 .pano-wrap{position:absolute;inset:0}
 .pano{width:100%;height:100%;background-repeat:repeat-x;background-size:auto 100%;cursor:grab;touch-action:pan-y;position:relative}
 .pano:active{cursor:grabbing}
-.pano-hint{position:absolute;bottom:100px;left:50%;transform:translateX(-50%);background:rgba(0,0,0,.7);backdrop-filter:blur(8px);color:#fff;padding:8px 16px;border-radius:99px;font-size:12.5px;font-weight:500;pointer-events:none;transition:opacity .4s;display:inline-flex;align-items:center;gap:6px}
-.pano-rooms{position:absolute;bottom:64px;left:18px;right:18px;display:flex;gap:6px;overflow-x:auto;padding-bottom:4px}
+.pano-hint{position:absolute;bottom:64px;left:50%;transform:translateX(-50%);background:rgba(0,0,0,.7);backdrop-filter:blur(8px);color:#fff;padding:8px 16px;border-radius:99px;font-size:12.5px;font-weight:500;pointer-events:none;transition:opacity .4s;display:inline-flex;align-items:center;gap:6px}
+.pano-rooms{position:absolute;bottom:16px;left:18px;right:18px;display:flex;gap:6px;overflow-x:auto;padding-bottom:4px}
 .pano-rooms button{padding:8px 16px;border-radius:99px;background:rgba(255,255,255,.14);backdrop-filter:blur(8px);color:rgba(255,255,255,.9);font:500 12.5px var(--font-body);border:1px solid rgba(255,255,255,.2);white-space:nowrap;transition:.2s}
 .pano-rooms button.on{background:#fff;color:#171310;border-color:#fff}
-.tour-frame{width:100%;height:100%;border:0}
-.plan-view{width:100%;height:100%;object-fit:contain;background:var(--paper);padding:20px}
+.tour-frame{position:absolute;inset:0;width:100%;height:100%;border:0}
+.plan-view{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;background:var(--paper);padding:20px}
 
 .rv{opacity:0;transform:translateY(30px);transition:opacity .8s var(--ease),transform .8s var(--ease)}
 .rv.on{opacity:1;transform:none}
@@ -331,6 +353,8 @@ body.cookies-open .wa-fab{opacity:0;pointer-events:none}
   .hero-cta{flex-direction:column;gap:10px;margin-bottom:32px}
   .hero-cta .btn{width:100%;justify-content:center;padding:14px 18px;min-width:0;flex:none}
   .hero-cta .btn svg.i{font-size:17px}
+  .hero-mosaic{gap:10px}
+  .tile-label b{font-size:15px}
   section.collection{padding:70px 0 60px}
   .tramites,.faq,.contact{padding:70px 0}
   .location{padding:70px 0}
@@ -339,17 +363,19 @@ body.cookies-open .wa-fab{opacity:0;pointer-events:none}
   .specs{grid-template-columns:repeat(2,1fr)}
   .modal{padding:0}
   .modal-dialog{border-radius:0;min-height:100vh}
-  .modal-hero{aspect-ratio:4/3}
+  .stage{aspect-ratio:4/3}
   .modal-title-row h2{font-size:30px}
+  .modal-tabs{top:12px;left:12px}
   .modal-tabs button{padding:8px 12px;font-size:12px}
-  .thumbs{bottom:56px}
-  .thumbs img{width:64px;height:46px}
+  .nav-arrow{width:38px;height:38px}
+  .thumbs{padding:10px 14px}
+  .thumbs img{width:72px;height:52px}
+  .lb-nav{width:42px;height:42px}
   .footer-grid{grid-template-columns:1fr;gap:28px}
   .footer-bottom{flex-direction:column;text-align:center;gap:8px}
   .bottom-nav{display:flex}
   .wa-fab{display:grid;bottom:calc(82px + env(safe-area-inset-bottom,0px));right:16px;width:52px;height:52px;font-size:24px}
   body{padding-bottom:72px}
-  .nav-arrow{opacity:1;width:36px;height:36px}
   .brand-text small{font-size:9.5px}
   .cookies{bottom:calc(76px + env(safe-area-inset-bottom,0px));padding:14px 16px}
   .cookies-inner{gap:12px}
@@ -403,6 +429,7 @@ body.cookies-open .wa-fab{opacity:0;pointer-events:none}
   <symbol id="i-camera" viewBox="0 0 24 24"><path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"/><circle cx="12" cy="13" r="4"/></symbol>
   <symbol id="i-rotate" viewBox="0 0 24 24"><path d="M3 12a9 9 0 0 1 9-9 9.75 9.75 0 0 1 6.74 2.74L21 8"/><path d="M21 3v5h-5"/><path d="M21 12a9 9 0 0 1-9 9 9.75 9.75 0 0 1-6.74-2.74L3 16"/><path d="M3 21v-5h5"/></symbol>
   <symbol id="i-sparkle" viewBox="0 0 24 24"><path d="m12 3 1.9 5.6L19.5 10.5l-5.6 1.9L12 18l-1.9-5.6L4.5 10.5l5.6-1.9z"/></symbol>
+  <symbol id="i-expand" viewBox="0 0 24 24"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/></symbol>
   <symbol id="i-cookie" viewBox="0 0 24 24"><path d="M12 2a10 10 0 1 0 10 10 4 4 0 0 1-5-5 4 4 0 0 1-5-5"/><path d="M8.5 8.5v.01M16 15.5v.01M12 12v.01M11 17v.01M7 14v.01"/></symbol>
   <symbol id="i-wa" viewBox="0 0 24 24"><path d="M17.5 14.4c-.3-.1-1.7-.8-2-.9-.3-.1-.5-.2-.7.1-.2.3-.8 1-.9 1.2-.2.2-.3.2-.6.1-.3-.1-1.3-.5-2.4-1.5-.9-.8-1.5-1.8-1.7-2.1-.2-.3 0-.5.1-.6.1-.1.3-.3.4-.5.1-.2.2-.3.3-.5.1-.2 0-.4 0-.5-.1-.1-.7-1.6-.9-2.2-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.2 5.1 4.5.7.3 1.3.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.8-.7 2-1.4.2-.7.2-1.3.2-1.4-.1-.1-.3-.2-.6-.3M12 2C6.5 2 2 6.5 2 12c0 1.8.5 3.5 1.3 4.9L2 22l5.3-1.4c1.4.8 3 1.2 4.7 1.2 5.5 0 10-4.5 10-10S17.5 2 12 2m0 18.2c-1.5 0-3-.4-4.2-1.2l-.3-.2-3.1.8.8-3-.2-.3C4.2 15 3.8 13.5 3.8 12c0-4.5 3.7-8.2 8.2-8.2s8.2 3.7 8.2 8.2-3.7 8.2-8.2 8.2"/></symbol>
 </svg>
@@ -449,8 +476,7 @@ body.cookies-open .wa-fab{opacity:0;pointer-events:none}
         </div>
       </div>
       <div class="hero-visual">
-        <div class="hero-img hero-img-1" id="hero-img-1"></div>
-        <div class="hero-img hero-img-2" id="hero-img-2"></div>
+        <div class="hero-mosaic" id="hero-mosaic" aria-label="Fachadas de las 4 casas"></div>
         <div class="hero-tag">
           <span class="dot"></span>
           <div><b>Pregunte sin Compromiso</b><small>Obtenga más información sin compromiso</small></div>
@@ -641,7 +667,10 @@ body.cookies-open .wa-fab{opacity:0;pointer-events:none}
   <button class="lightbox-close" onclick="closeLightbox()" aria-label="Cerrar imagen">
     <svg class="i" style="font-size:24px;stroke:#fff"><use href="#i-x"/></svg>
   </button>
+  <button class="lb-nav prev" onclick="lbNav(-1)" aria-label="Foto anterior"><svg class="i"><use href="#i-chev-l"/></svg></button>
   <img id="lightbox-img" src="" alt="Foto completa">
+  <button class="lb-nav next" onclick="lbNav(1)" aria-label="Foto siguiente"><svg class="i"><use href="#i-chev-r"/></svg></button>
+  <div class="lb-count" id="lb-count"></div>
 </div>
 
 <script>
@@ -788,6 +817,15 @@ document.addEventListener("error", e => {
   if (t.tagName === "IMG" && !t.dataset.fb) { t.dataset.fb = "1"; t.src = ph("Foto no disponible", 32); }
 }, true);
 
+function onSwipe(el, cb) {
+  let x0 = 0, y0 = 0;
+  el.addEventListener("touchstart", e => { x0 = e.touches[0].clientX; y0 = e.touches[0].clientY; }, { passive: true });
+  el.addEventListener("touchend", e => {
+    const dx = e.changedTouches[0].clientX - x0, dy = e.changedTouches[0].clientY - y0;
+    if (Math.abs(dx) > 50 && Math.abs(dx) > Math.abs(dy)) cb(dx < 0 ? 1 : -1);
+  }, { passive: true });
+}
+
 /* ==================== SETUP ==================== */
 $("#year").textContent = new Date().getFullYear();
 const msgDefault = "Hola, me interesa una de las casas en venta en Huimanguillo.";
@@ -798,8 +836,12 @@ $("#promo-wa").href = wa("Hola, quiero promocionar mi casa o negocio.", CONFIG.t
 const mapsUrl = `https://www.google.com/maps/search/?api=1&query=${CONFIG.coords}`;
 $("#map-all").href = mapsUrl;
 
-$("#hero-img-1").style.backgroundImage = `url("img/Casa1/fachada.jpeg")`;
-$("#hero-img-2").style.backgroundImage = `url("img/Casa1/sala%20comedor.jpeg")`;
+/* Hero: mosaico con la fachada de cada casa */
+$("#hero-mosaic").innerHTML = HOUSES.map((c, i) => `
+  <a class="mosaic-tile" href="#casa-${c.id}" aria-label="Ver ${c.n}">
+    <img src="${pick(c.ext,0,c.n,c.hue)}" alt="Fachada de ${c.n}" ${i < 2 ? 'fetchpriority="high"' : 'loading="lazy"'} decoding="async">
+    <span class="tile-label"><b>${c.n}</b><small>${money(c.price)}</small></span>
+  </a>`).join("");
 
 /* ==================== THEME ==================== */
 $("#theme-toggle").addEventListener("click", () => {
@@ -862,9 +904,9 @@ $("#grid").addEventListener("keydown", e => {
   if (card && (e.key === "Enter" || e.key === " ")) { e.preventDefault(); openModal(+card.dataset.id); }
 });
 
-/* ==================== MODAL & LIGHTBOX ==================== */
+/* ==================== MODAL ==================== */
 const state = {
-  current:null, tab:"ext", galleryIdx:0,
+  current:null, tab:"ext", galleryIdx:0, opener:null, lb:null, lbI:0,
   panoRoom:null, panoX:0, panoDrag:false, panoAuto:true, panoRAF:null, panoStartX:0, panoStartVal:0
 };
 
@@ -893,16 +935,27 @@ function closeModal() {
   if (state.opener && state.opener.focus) state.opener.focus();
 }
 
-// LIGHTBOX FUNCTIONS
-function openLightbox(src) {
-  $("#lightbox-img").src = src;
+/* ==================== LIGHTBOX ==================== */
+function openLightbox() {
+  state.lb = galleryList(); state.lbI = state.galleryIdx;
+  paintLightbox();
   $("#lightbox").classList.add("on");
   $("#lightbox").setAttribute("aria-hidden", "false");
+}
+function paintLightbox() {
+  $("#lightbox-img").src = state.lb[state.lbI];
+  $("#lb-count").textContent = `${state.lbI + 1} / ${state.lb.length}`;
+}
+function lbNav(d) {
+  state.lbI = (state.lbI + d + state.lb.length) % state.lb.length;
+  paintLightbox();
 }
 function closeLightbox() {
   $("#lightbox").classList.remove("on");
   $("#lightbox").setAttribute("aria-hidden", "true");
+  if (state.lb) { goTo(state.lbI); state.lb = null; }
 }
+onSwipe($("#lightbox"), lbNav);
 
 $("#modal").addEventListener("click", e => { if (e.target.id === "modal") closeModal(); });
 addEventListener("keydown", e => {
@@ -910,25 +963,44 @@ addEventListener("keydown", e => {
     if ($("#lightbox").classList.contains("on")) closeLightbox();
     else if ($("#modal").classList.contains("on")) closeModal();
   }
-  if (!state.current || !$("#modal").classList.contains("on") || $("#lightbox").classList.contains("on")) return;
+  if ($("#lightbox").classList.contains("on")) {
+    if (e.key === "ArrowLeft") lbNav(-1);
+    if (e.key === "ArrowRight") lbNav(1);
+    return;
+  }
+  if (!state.current || !$("#modal").classList.contains("on")) return;
   if (e.key === "ArrowLeft") navGallery(-1);
   if (e.key === "ArrowRight") navGallery(1);
 });
 
-function navGallery(dir) {
-  const c = state.current;
-  const arr = state.tab === "ext" ? c.ext : state.tab === "int" ? c.int : null;
-  const n = arr && arr.length ? arr.length : 4;
-  if (n <= 1) return;
-  state.galleryIdx = (state.galleryIdx + dir + n) % n;
+/* ==================== GALERÍA ==================== */
+function galleryList(c = state.current) {
+  const arr = state.tab === "ext" ? c.ext : c.int;
+  const label = state.tab === "ext" ? "Exterior" : "Interior";
+  const n = arr.length > 0 ? arr.length : 4;
+  return Array.from({ length: n }, (_, k) => pick(arr, k, `${c.n} · ${label} ${k + 1}`, c.hue + k * 6));
+}
+function goTo(i) {
+  const list = galleryList(), n = list.length;
+  state.galleryIdx = (i + n) % n;
   const img = $("#modal-view .big");
   if (img) {
-    img.src = pick(arr, state.galleryIdx, `${c.n} · ${state.tab === "ext" ? "Exterior" : "Interior"} ${state.galleryIdx + 1}`, c.hue + state.galleryIdx * 6);
-    updateThumbs();
+    img.style.opacity = 0;
+    const pre = new Image();
+    pre.onload = pre.onerror = () => { img.src = list[state.galleryIdx]; img.style.opacity = 1; };
+    pre.src = list[state.galleryIdx];
+    new Image().src = list[(state.galleryIdx + 1) % n];
   }
+  updateThumbs();
 }
+function navGallery(dir) { goTo(state.galleryIdx + dir); }
 function updateThumbs() {
-  $$(".thumbs img").forEach((t,i) => t.classList.toggle("on", i === state.galleryIdx));
+  const thumbs = $$(".thumbs img");
+  thumbs.forEach((t, i) => t.classList.toggle("on", i === state.galleryIdx));
+  const on = $(".thumbs img.on");
+  if (on) on.scrollIntoView({ block: "nearest", inline: "center", behavior: "smooth" });
+  const cnt = $(".g-count");
+  if (cnt) cnt.textContent = `${state.galleryIdx + 1} / ${thumbs.length}`;
 }
 
 function renderModal() {
@@ -986,30 +1058,32 @@ function renderModal() {
 
 function renderTabContent(c) {
   if (state.tab === "ext" || state.tab === "int") {
-    const arr = state.tab === "ext" ? c.ext : c.int;
+    const list = galleryList(c);
     const label = state.tab === "ext" ? "Exterior" : "Interior";
-    const n = arr.length > 0 ? arr.length : 4;
-    const src = k => pick(arr, k, `${c.n} · ${label} ${k+1}`, c.hue + k*6);
-    
-    // Se agrega onclick para abrir el Lightbox (tamaño original)
-    return `<img class="big" src="${src(state.galleryIdx)}" alt="${label}" onclick="openLightbox(this.src)">
-      <button class="nav-arrow prev" aria-label="Anterior">${icon('i-chev-l')}</button>
-      <button class="nav-arrow next" aria-label="Siguiente">${icon('i-chev-r')}</button>
-      <div class="thumbs">
-        ${Array.from({length:n}, (_,k) => `<img src="${src(k)}" data-k="${k}" class="${k===state.galleryIdx?'on':''}" alt="Foto ${k+1}" loading="lazy" decoding="async">`).join("")}
-      </div>`;
-  }
-  if (state.tab === "dis") {
-    return `<img class="plan-view" src="${c.plano || ph(c.n + ' · Plano', c.hue, 1600, 1000)}" alt="Plano">`;
-  }
-  if (c.tour) return `<iframe class="tour-frame" src="${c.tour}" allowfullscreen loading="lazy" title="Tour 3D"></iframe>`;
-  return `<div class="pano-wrap">
-    <div class="pano" id="pano"></div>
-    <div class="pano-hint" id="pano-hint">${icon('i-chev-l')} Arrastra para girar ${icon('i-chev-r')}</div>
-    <div class="pano-rooms">
-      ${Object.keys(c.pano).map((r,j) => `<button data-room="${r}" class="${j===0?'on':''}">${r}</button>`).join("")}
+    return `<div class="stage">
+      <img class="big" src="${list[state.galleryIdx]}" alt="${label} de ${c.n}" onclick="openLightbox()">
+      <button class="nav-arrow prev" aria-label="Foto anterior">${icon('i-chev-l')}</button>
+      <button class="nav-arrow next" aria-label="Foto siguiente">${icon('i-chev-r')}</button>
+      <button class="g-full" onclick="openLightbox()" aria-label="Ver en pantalla completa">${icon('i-expand')}</button>
+      <span class="g-count">${state.galleryIdx + 1} / ${list.length}</span>
     </div>
-  </div>`;
+    <div class="thumbs">${list.map((s, k) => `<img src="${s}" data-k="${k}" class="${k === state.galleryIdx ? 'on' : ''}" alt="Foto ${k + 1}" loading="lazy" decoding="async">`).join("")}</div>`;
+  }
+  let inner;
+  if (state.tab === "dis") {
+    inner = `<img class="plan-view" src="${c.plano || ph(c.n + ' · Plano', c.hue, 1600, 1000)}" alt="Plano">`;
+  } else if (c.tour) {
+    inner = `<iframe class="tour-frame" src="${c.tour}" allowfullscreen loading="lazy" title="Tour 3D"></iframe>`;
+  } else {
+    inner = `<div class="pano-wrap">
+      <div class="pano" id="pano"></div>
+      <div class="pano-hint" id="pano-hint">${icon('i-chev-l')} Arrastra para girar ${icon('i-chev-r')}</div>
+      <div class="pano-rooms">
+        ${Object.keys(c.pano).map((r,j) => `<button data-room="${r}" class="${j===0?'on':''}">${r}</button>`).join("")}
+      </div>
+    </div>`;
+  }
+  return `<div class="stage">${inner}</div>`;
 }
 
 function bindModalEvents() {
@@ -1021,13 +1095,9 @@ function bindModalEvents() {
     bindModalEvents();
     if (state.tab === "tour" && !c.tour) initPano();
   });
-  $$(".thumbs img").forEach(t => t.onclick = () => {
-    state.galleryIdx = +t.dataset.k;
-    const arr = state.tab === "ext" ? state.current.ext : state.current.int;
-    const label = state.tab === "ext" ? "Exterior" : "Interior";
-    $("#modal-view .big").src = pick(arr, state.galleryIdx, `${state.current.n} · ${label} ${state.galleryIdx+1}`, state.current.hue + state.galleryIdx*6);
-    updateThumbs();
-  });
+  $$(".thumbs img").forEach(t => t.onclick = () => goTo(+t.dataset.k));
+  const stage = $(".stage .big") && $(".stage");
+  if (stage) onSwipe(stage, d => navGallery(d));
   const prev = $(".nav-arrow.prev"), next = $(".nav-arrow.next");
   if (prev) prev.onclick = () => navGallery(-1);
   if (next) next.onclick = () => navGallery(1);
