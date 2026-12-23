@@ -1167,15 +1167,13 @@ function renderTabContent(c) {
 }
 
 /* ==================== VIDEO ==================== */
+/* ==================== VIDEO ==================== */
 function playVideo() {
   const c = state.current;
   const id = ytId(c.video);
-  if (!id) { window.open(c.video, "_blank"); return; }
+  if (!id) { window.open(c.video, "_blank", "noopener"); return; }
 
-  const isHttp = location.protocol === "http:" || location.protocol === "https:";
-  const originParam = isHttp ? `&origin=${encodeURIComponent(location.origin)}` : "";
-  const referrerParam = isHttp ? `&widget_referrer=${encodeURIComponent(location.href)}` : "";
-  const embedUrl = `https://www.youtube.com/embed/${id}?autoplay=1&rel=0&modestbranding=1&playsinline=1${originParam}${referrerParam}`;
+  const embedUrl = `https://www.youtube-nocookie.com/embed/${id}?autoplay=1&rel=0&playsinline=1`;
   const watchUrl = `https://www.youtube.com/watch?v=${id}`;
 
   $(".stage").innerHTML = `
