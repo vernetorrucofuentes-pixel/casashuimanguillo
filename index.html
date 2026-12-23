@@ -1166,23 +1166,21 @@ function renderTabContent(c) {
   </div>`;
 }
 
-/* ==================== VIDEO ==================== */
-/* ==================== VIDEO ==================== */
+
 /* ==================== VIDEO ==================== */
 function playVideo() {
   const c = state.current;
   const id = ytId(c.video);
+  const watchUrl = id ? `https://www.youtube.com/watch?v=${id}` : c.video;
   if (!id) { window.open(c.video, "_blank", "noopener"); return; }
 
-  const embedUrl = `https://www.youtube-nocookie.com/embed/${id}?autoplay=1&rel=0&playsinline=1`;
-  const watchUrl = `https://www.youtube.com/watch?v=${id}`;
+  const embedUrl = `https://www.youtube-nocookie.com/embed/${id}?rel=0&playsinline=1`;
 
   $(".stage").innerHTML = `
     <iframe class="vid-frame"
       src="${embedUrl}"
       title="Video de ${c.n}"
-      allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share; fullscreen"
-      referrerpolicy="strict-origin-when-cross-origin"
+      allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
       allowfullscreen></iframe>
     <a class="vid-fallback" href="${watchUrl}" target="_blank" rel="noopener">
       ${icon('i-play','fill')} Ver en YouTube
