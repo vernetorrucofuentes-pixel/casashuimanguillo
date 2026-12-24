@@ -1175,7 +1175,7 @@ function playVideo() {
   const watchUrl = id ? `https://www.youtube.com/watch?v=${id}` : c.video;
   if (!id) { window.open(c.video, "_blank", "noopener"); return; }
 
-  const embedUrl = `https://www.youtube-nocookie.com/embed/${id}?rel=0&playsinline=1`;
+  const embedUrl = `https://www.youtube-nocookie.com/embed/${id}?autoplay=1&mute=1&rel=0&playsinline=1`;
 
   $(".stage").innerHTML = `
     <iframe class="vid-frame"
